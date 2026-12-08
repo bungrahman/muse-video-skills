@@ -1,0 +1,80 @@
+# Onthel-Life-Style 3D Video (/onthel)
+
+## Command and scope
+
+- Start this workflow when the user sends `/onthel` followed by a video title/topic, or says "bikin video onthel" plus a title.
+- This is an ADAPTATION of the `/roblox` Three.js pipeline (same render pattern, camera library, caption/music/QC rules), but with a completely different art direction: **Onthel Life: Street Bike-inspired**, NOT Roblox.
+- Flow is light like `/roblox`: one coded intake checklist, one scene table for videos >30s, build, QC, deliver. NO five `/motion` SOP gates.
+- Legal/originality: inspired by the game's world and mood only. Never rip the game's assets, models, logo, music or UI. Every model (bike, character, village, rice fields, beach) is original code built in Three.js.
+
+## Art direction — Onthel, not Roblox (locked by the creator 2026-12-07)
+
+- **World:** an Indonesian mini town — village lanes (gang kampung), main road, rice fields (sawah berpetak), beach at the end of the route, warung, village houses with tile roofs, coconut palms, fences, utility poles. Local atmosphere over photorealism.
+- **Ground/props:** real surfaces — asphalt with markings, dirt village paths, sand, water in rice fields and sea. NO studded baseplate, NO plastic building blocks anywhere.
+- **Characters:** human-proportioned 3D low-poly / semi-cartoon riders (normal head/body ratio, rounded limbs, hair, clothes, accessories) — NOT blocky R6 avatars, NOT chibi. Cast defaults: Habibi (lead) and Adit (partner), rebuilt in this human style on first production and saved as builders; record locked looks in a roster note for this series.
+- **The bike (hero object):** a detailed classic Dutch-style onthel rebuilt as a street bike — frame, curved handlebar, rims with spokes, tyres, saddle, gear/chain, pedals. Wheels rotate, pedals and legs pedal in sync with speed. Bike parts are swappable in garage/modif scenes (frame, stang, velg, ban, jok, gear, paint, decal) exactly like the game's main draw.
+- **Lighting/mood:** warm bright daylight for village/field rides, golden late-afternoon for beach, dynamic weather possible (clouds, rain) when the story calls for it. Relaxed "gowes santai keliling kampung" feeling by default.
+- **Camera:** game-like third-person follow behind/side of the rider is the signature shot, plus FPV handlebar view, close-ups on pedalling feet/wheels, and cinematic garage angles. Reuse `projects/camera-library/camera-moves.js` (follow, groundSkim, dollyIn, closeUp, crane, risingSpiral, fpv).
+
+## Signature game elements to use as story props
+
+Energy/stamina system (rider tires, cruises to recover), getting off the bike and walking, running/jumping/wheelie, emotes, in-game phone (missions, teleport to drag start, music, redeem codes), Photo Mode moments, and **drag races 100–400 m** at several locations. Use only what the chosen story needs.
+
+## Intake checklist (coded, like /roblox and /motion)
+
+Present pre-marked recommendations; user replies with changed codes only, or "gas".
+
+```
+JUDUL: <judul dari command>
+1) RUTE/LOKASI — 1A Gang kampung  1B Sawah  1C Pantai  1D Jalan raya  1E Garasi/modif  1F Campuran/rute panjang
+2) TEMA — 2A Gowes santai / slice of life  2B Balap drag  2C Modif sepeda  2D Petualangan keliling kota mini
+   2E Komedi  2F Edukasi/fakta unik onthel  2G Misi harian / simulasi  2H Rekomendasi Muse
+3) FORMAT NASKAH — 3A Narasi orang ketiga  3B Dialog bubble  3C Campuran  3D POV orang pertama + dialog BERSUARA (default, pola /roblox 3D)
+4) DURASI — 4A 10-15 detik (tes)  4B ~30 detik  4C ~60 detik  4D Ikuti suara / custom
+5) PAKET KAMERA — 5A Follow gowes (default)  5B Sinematik garasi  5C Balap (groundSkim + FPV)  5D Custom
+6) ENGAGEMENT — 6A Komentar pertanyaan spesifik  6B Kata kunci + pilih nomor  6C Pilih jalan cerita A/B
+   6D Tebak lanjutan / Part 2  6E Save & share  6F Follow
+7) SUARA — 7A TTS bawaan (profil per tokoh, sama seperti /roblox)  7B Rekaman suara the creator  7C Tanpa suara orang
+8) PEMERAN — 8A Habibi solo  8B Habibi + Adit  8C Ansambel  8D Custom
+MUSIK LATAR: wajib ada, sesuai tema (santai ceria / tegang balap), CC0 atau sintesis saja
+PILIHAN MUSE untuk judul ini: <kode-kode>
+```
+
+## ASSET GATE — no "sudah render, ternyata tidak ada X" (the creator, 2026-12-08: "Catet di semua SKILL")
+
+Hard rule, applies before EVERY production in this skill. The render is the LAST step, never the place where a missing asset is discovered ("udah render eh ternyata gag ada X" is a process failure, not bad luck).
+
+1. Before the scene table is locked, write a SPECIFIC named asset checklist for THIS video in its project folder (`ASSET-CHECKLIST.md`): every rider/character in this human style, the bike + every modif part the story names, every route segment (gang, sawah, pantai, jalan raya, garasi) piece by piece, every named prop (phone, sign, finish line), voice profiles, music and SFX — named item by item, never as a category.
+2. Mark each item ADA (built + verified in a previous video or a still) or BELUM. Every BELUM item is built AND verified on a read-back still BEFORE the scene table is locked and BEFORE any frame render starts. No exceptions for "small" items.
+3. Build priority for BELUM items follows evidence/data where it exists, not intuition or completeness.
+4. A new asset idea that appears mid-production goes into the checklist file FIRST, with its status — never into memory or chat only. When an item is finished, update its status to ADA and record its builder file.
+5. If a missing asset is still discovered during or after rendering, stop, log it in the checklist as a gate failure, build and verify it, and repair only the affected shots — then note it honestly in delivery.
+
+## SEND CHECK — bahan · cahaya · kamera (added 2026-12-08 at the creator's order "update ya", from @sendcr3ative's "Kota 3D pertama gue jelek" video, analysed and verified)
+
+Applies in full to this 3D pipeline, checked on pre-render stills and at QC:
+1. **BAHAN — no flat colors.** Procedural variation as a world standard: asphalt with texture and patches, dirt paths with tone scatter, rice-field water with tonal variation, tile roofs and walls with grain/stains, bike paint with subtle roughness variation (the hero bike especially — flat glossy plastic FAILS).
+2. **CAHAYA — light must bounce.** One sun key + sky hemisphere + a coloured bounce fill tinted by the dominant nearby surface (greenish over sawah, warm over tanah/asphalt, bright sand bounce at the beach). Fake the bounce with the fill — never path-trace this pipeline.
+3. **KAMERA — eye level is the default ground.** Follow/establishing shots default to rider eye height looking down the road/route into the space; the game-style follow cam sits at that height unless the beat names a deviation (cross-checks the Isaac Check discipline inherited from /roblox).
+
+## Inherited rules from /roblox (apply unchanged)
+
+- Hook in first 1–3 s, paid off at the end; no "halo guys" intro.
+- Object focus rule: a named/important object (bike part, sign, phone, finish line) gets a dedicated zoom beat ending in close-up, legible, held ~1.5–2 s, marked `ZOOM OBJEK:` in the scene table.
+- Golden ratio / phi composition for every shot; verify with phi-grid overlay on pre-render stills.
+- Collision rule: riders, bikes and characters never clip through solid objects; paths curve around props with clearance; stills at passing moments prove it.
+- Kinetic per-word sticker captions: bold, thick dark outline, backing shape behind the active word, words pop in with a small spring bounce, highlight moves word by word, max 2 lines, text exactly matches speech.
+- Background music mandatory, mixed −18 to −25 dB under narration, CC0 or synthesised only; SFX beat map (whoosh transitions, pop pop-ins, tick build/modif steps, ding highlights, success chime at payoff).
+- Scene table for videos >30 s before rendering; pre-render still check per beat; final-MP4 beat stills; honest safe-zone report; ffprobe verification.
+- Delivery always with the universal posting package (title, 1–3 sentence description ending in the engagement CTA, 5–10 hashtags) and the hashtag set must always include **#build_with_muse**.
+- Format master: 720x1280, 30 fps, H.264 + AAC unless the checklist says otherwise.
+
+## HIDUP overlay — penonton merasa videonya hidup (the creator, 2026-12-08: "adaptasi ke semua skill")
+
+Companion skill `hidup_video` (`/hidup`) applies in full to every /onthel production; this section is its binding summary here. Add a `HIDUP:` line per beat in the scene table: `tokoh idle/napas · dunia gerak · kamera body · foley/bed` — an empty HIDUP line fails the pre-render still check.
+- **Tokoh bernapas:** breath cycle ≈3–4 s and blink every 2.5–5 s seeded for riders at stops and in close-ups; at stops a rider does one purposeful idle (glance around, wipe sweat, adjust cap, sip); reaction delay 0.25–0.4 s (e.g. a chicken darts out, THEN the rider brakes/flinches).
+- **Dunia jalan sendiri:** the ride passes a living world — villagers on their own loops, chickens pecking/scattering, laundry, warung smoke, sawah water shimmer, other riders in the distance, muted vs the cast and never blocking the route. ≥2 ambient motions per route segment.
+- **Kamera bernapas:** follow camera gets a slow breathing drift; FPV gets handlebar micro-vibration scaled by surface (smooth asphalt < dirt < sand); garage/static shots keep a hair of operator settle, never robotic perfection.
+- **Suara hidup:** 3 layers — continuous route bed (wind, village/market murmur, crossfaded per segment), mid-distance life (far motorbike, rooster, distant voices), mandatory foley for contacts: chain/pedals, tyre sound per actual surface, brake squeak, bell, feet on the ground at stops.
+- **Prop/bike punya ingatan:** dust accumulates on the ridden bike, a modif part fitted in the garage stays fitted for the rest of the video, stamina/energy state persists — a resetting bike or prop fails QC.
+- **HIDUP Check in QC:** muted 1× watch — any 3 s stretch with no rider micro-motion AND no world motion fails (a pure ride shot passes on world life alone); plus surface-foley check and bike-state first-vs-last check. Report the result in delivery in one honest line.

@@ -1,0 +1,52 @@
+# Muse Video Skills
+
+A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, and presenter-replacement edits.
+
+Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`) that tells Muse exactly how to run one video format: a coded intake checklist the creator answers with short codes, a scene table, locked characters and voices, camera grammar, layered quality checks, and a ready-to-post delivery package.
+
+> Catatan singkat (Bahasa Indonesia): Ini kumpulan skill produksi video untuk agen AI personal Muse. Setiap folder adalah satu format video lengkap dengan checklist, tabel scene, dan cek kualitasnya. Silakan adaptasi path, webhook, dan aset ke setup kamu sendiri.
+
+## The skills
+
+| Command | Skill folder | What it makes |
+|---|---|---|
+| `/roblox` | `skills/roblox_video/` | Roblox-style 3D vertical videos (Three.js): first-person POV narration + voiced dialog, locked blocky cast, 8 themes |
+| `/stickman` | `skills/stickman_video/` | Minimal line-art stickman videos drawn entirely with code (Canvas 2D), with a 2D camera system |
+| `/motion` | `skills/motion_graphics_video/` | Motion-graphics explainers in Remotion: kinetic typography, original SVG vectors, a locked mascot presenter, five approval gates |
+| `/onthel` | `skills/onthel_video/` | Onthel-style 3D videos: Indonesian small-town world, human-proportioned low-poly riders on detailed classic bicycles |
+| `/hidup` | `skills/hidup_video/` | "Living World" overlay for any of the other skills: breathing/blinking characters, a world that moves on its own, living sound, prop-state continuity |
+| `/gantipresenter` | `skills/video_presenter_replacement/` | Edits an uploaded video: replaces the on-camera presenter with a 3D animated mascot streamer, Indonesian dub + burned-in subtitles |
+| `/color-pencil` | `skills/color_pencil_video/` | Colored-pencil-on-paper videos drawn with code: jittered strokes, hatched fills, line-boil animation |
+
+## The shared quality system
+
+All skills share one quality stack, developed from real production failures:
+
+1. **Asset Gate** — before any scene table or render, a per-video `ASSET-CHECKLIST.md` lists every needed asset item-by-item as present/missing; every missing item is built and verified on a read-back still *before* rendering. No more "rendered already, turns out X doesn't exist".
+2. **Isaac Check** — anti-"looks AI" discipline: one locked character identity (never a guessing sheet), the reference image wins over contradicting text, and every beat names its camera as *angle · lens · light* — "cinematic" is not a camera spec.
+3. **Send Check** — materials, light, camera: no flat colours (every material gets noise/dirt/roughness variation), light must bounce (key + sky + coloured bounce fill), camera at eye level looking *into* the space.
+4. **HIDUP overlay** — life lives between the big actions: breath and blink cycles, reaction delay, ambient world motion, a breathing camera, three layers of living sound, and props that remember their state.
+
+Plus standing rules across the suite: theme-matched background music is mandatory (CC0 or synthesised only), kinetic per-word sticker subtitles with no background panel, honest QC that separates technical checks from actually watching the result, and a ready-to-post package (title, description, hashtags) with every finished video.
+
+## Install
+
+1. Clone this repo.
+2. Copy the skill folders you want from `skills/` into your own Muse custom-skills directory (e.g. `~/workspace/custom-skills/`).
+3. Ask Muse to use them — e.g. send `/roblox <your title>` in chat and Muse will run the skill's intake checklist.
+
+## Adapt it to your setup
+
+These skills were written for one creator's pipeline, then sanitised for release. Before using them, adapt:
+
+- **Paths** — project/asset paths are generic placeholders (`projects/…`, `assets/…`, `tools/…`); point them at your own folders.
+- **Webhooks** — delivery can optionally POST a finished video to your own automation (the skills use an n8n webhook, shown as `<YOUR_N8N_WEBHOOK_URL>`); set your own URL and payload schema, and keep the "ask before sending" rule.
+- **Characters, voices, brand assets** — the cast names, TTS voice profiles, and mascot references inside the skills are the original creator's content; replace them with your own.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+---
+
+Built with Muse.

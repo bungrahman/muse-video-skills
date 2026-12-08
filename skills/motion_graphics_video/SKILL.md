@@ -1,0 +1,210 @@
+# Motion Graphics Video (/motion)
+
+## Command and intake gate
+
+- Start this workflow when the user sends the command `/motion` followed by a video title, or an equivalent phrase such as "bikin motion" plus a title.
+
+- Ask back before any production work. Send one checklist message with the seven choices below and wait for the user to check or edit it, unless the user already gave a choice in the command or says to use the defaults.
+
+- Pre-check any choice the user already stated in the command and only ask about the ones still missing.
+
+```
+JUDUL: <judul dari command>
+1) FORMAT & PANGGUNG
+   [ ] Vertikal 9:16 720x1280, panggung Kertas Grid + Browser Bar (default)
+   [ ] Vertikal 9:16, panggung Polos Studio
+   [ ] Horizontal 16:9 1280x720, panggung Kertas Grid + Browser Bar
+   [ ] Kotak 1:1 1080x1080, panggung Kertas Grid + Browser Bar
+2) JENIS ENGAGEMENT
+   [ ] Komentar kata kunci + pilih nomor (default)
+   [ ] Komentar pertanyaan terbuka
+   [ ] Save dan Share
+   [ ] Follow
+   [ ] Polling
+3) DURASI
+   [ ] Ikuti suara, sekitar 90 detik (default)
+   [ ] 60 detik
+   [ ] 30 detik
+   [ ] Custom, isi sendiri
+4) PALET WARNA
+   [ ] Hijau Sage (default) #6da544, #f2c94c, #1d2a30, #fffef6, #f2762e
+   [ ] Biru Langit
+   [ ] Oranye Jangkar
+   [ ] Custom, isi sendiri
+5) ELEMEN WHITEBOARD (tidak wajib)
+   [ ] Tanpa whiteboard (default)
+   [ ] Pakai whiteboard
+6) GENRE
+   [ ] Rekomendasi Muse dari judul (default, sesuai SOP Bab 2)
+   [ ] Horror & Mystery
+   [ ] Comedy
+   [ ] Drama & Emotional
+   [ ] Adventure & Fantasy
+   [ ] Thriller & Suspense
+   [ ] Folklore, Legend & History
+   [ ] Educational Storytelling
+   [ ] Sci-Fi
+   [ ] Slice of Life
+   [ ] Hybrid Genre
+7) GAYA VISUAL TEKNIS (untuk scene teknis)
+   [ ] Campuran, Muse putuskan per scene dan tunjukkan di Storyboard Gate (default)
+   [ ] Mock UI produk
+   [ ] Diagram / skema
+   [ ] Screenshot produk asli
+PRESENTER: Maskot Jangkar (default) atau tanpa presenter
+NARASI: Bahasa Bayi Indonesia (default) atau gaya lain
+SUARA NARASI: Rekaman suara the creator sendiri membaca naskah (default)
+```
+
+- Treat the checked answers as the spec for the whole job. Do not silently change format, engagement type, duration or palette later.
+
+- The whiteboard element is optional and never mandatory (user's rule, 2026-12-06). Only include a whiteboard when the checklist says "Pakai whiteboard"; otherwise design the scenes without one and never add it on your own initiative.
+
+- Genre is a checklist choice (added by the user, 2026-12-06). If the user picks a genre, follow that genre, following Bab 2 of the SOP. If the user leaves it on the default, analyse the title, recommend the best genre, and explain the genre, mood, main conflict and engagement potential in the Gate 1 package. The approved genre drives narration style, the Bab 7 subtitle adaptation, mood, colour mood, editing rhythm and the ending, and never change the genre after the Story Gate is approved without the user's consent.
+
+- The technical visual style is a checklist choice (added by the user, 2026-12-06). Apply the chosen style to every technical scene. On the default mixed setting, decide per scene between a product UI mock, a diagram or schematic, and a real product screenshot, and show the choice in the storyboard at Gate 3.
+
+## Analyse the reference
+
+- Probe any reference video the user gives with `ffprobe` and record its size, frame rate and duration before designing anything.
+
+- Extract frames with `ffmpeg` at one frame per five seconds and write down the motion grammar of the reference, covering word entrances, highlight sweeps, card entrances, transitions and presenter behaviour.
+
+- Match the reference motion grammar in the new video and change only the topic, words and assets, unless the user asks for a new style.
+
+## Write the script
+
+- Structure the script as a hook question, a short rebuttal, a numbered teaser list, one feature per scene, and a closing call to action.
+
+- Write in Bahasa Bayi when chosen, meaning very simple words and one everyday analogy per point, such as a helpful robot, a good friend who remembers, or a mother who reminds you.
+
+- Place the engagement action twice, once early in the video and once big at the end. For comment engagement, plant a keyword plus a numbered choice early and repeat it in the closing scene with a promise tied to the most picked number.
+
+- Keep each scene script near 20 to 25 words so one scene of voice-over runs about 7 to 10 seconds, and scale the scene count to the chosen duration.
+
+## Build the assets
+
+- Draw original SVG vectors for the cards in the chosen palette, using a thick ink outline near 10 units, rounded joins and a flat fill style, and save the pack under `assets/vector-pack/` plus a copy in the project at `public/vector/`.
+
+- Validate every SVG by parsing it as XML before using it. Do not put any on-screen credit line in the video (no "Vector: buatan Muse" or similar); the user explicitly removed on-screen credits on 2026-12-06.
+
+- Use free external vectors from ManyPixels or Storyset only when the user asks for them, and record the source of each file in `ASSETS/CREDITS.md` in the project.
+
+- Brand accuracy rule (user's rule, 2026-12-06). When the script names a specific brand or product, the visuals for that brand must be the real official brand assets, meaning the official logo or official product imagery, taken from the brand's official source or provided by the user. Never draw an imitation logo or a generic stand-in and present it as the brand. If no official asset can be obtained, show the brand name as plain typography instead and flag the missing asset at the Story or Production Gate rather than faking it.
+
+- Technical accuracy rule (user's rule, 2026-12-06). When a scene explains something technical, its illustration must be a real technical visual, meaning an accurate diagram, schematic, chart, or a screenshot of the actual product or interface being explained, not a decorative generic cartoon. Hand-drawn generic SVG vectors are only for abstract, non-technical concepts such as memory, reminders or chatting.
+
+- Use the Jangkar mascot as presenter when chosen, from the transparent PNG at `projects/remotion-video/public/avatar/maskot-presenter.png`, regenerated from `assets/maskot-jangkar-presenter-transparan.png` when missing.
+
+## Produce in Remotion
+
+- Build in the existing project at `projects/remotion-video` and reuse the components in `src/MuseFeatures.tsx`, covering the stage, kinetic headline, card, checklist rows, presenter and captions.
+
+- Apply the kinetic typography rules from the reference. Pop each word in one by one with a five frame stagger and a scale from 0.7 to 1, sweep a green or yellow highlight behind the keyword over eight frames after it lands, punch the headline to scale 1.07 with a two frame shake on the scene beat, spring cards in from scale 0.82 with a rotation from minus 2.5 degrees, stagger card rows by nine frames, and slide each new scene in from the right with a page label such as "hal 2".
+
+- Motion quality standards (user's rule, 2026-12-06): easing, parallax, and light and shadow are mandatory systems, not decoration.
+  - Easing. Every movement uses smooth easing, never linear motion, except constant loops such as the presenter bob. Entrances use a spring (damping about 10 to 12) or an ease-out curve, scene slides ease out, exits ease in, and any camera-like move eases in and out. In Remotion use `spring()` or `Easing.bezier` / `Easing.out(Easing.cubic)` inside `interpolate`; word pops keep their slight overshoot from the spring.
+  - Parallax. Build every stage in depth layers and move them at different speeds during scene transitions and subtle idle drift: the background layer (grid or plain decor, soft blobs) moves at 30 to 50 percent of the foreground speed, the card layer at about 70 percent, and the foreground (headline, presenter, captions) at full speed. Keep parallax subtle and never let it push the presenter out of the bottom right or the captions out of their band; those two positions stay locked.
+  - Light and shadow. One consistent light direction for the whole video, from the top left. Cards and pills keep the hard offset shadow falling down and to the right in the ink colour, the presenter carries a soft drop shadow that grounds him at the bottom of the stage, and the keyword highlight sweep reads as the light pass over the headline. Shadows always use the palette ink colour at reduced opacity, never a heavy pure black blur, and the same direction and weight must appear in every scene; check this on the QA stills and again at the Final QC Gate.
+
+- Synthesise one voice-over file per scene with `/opt/hatch/bin/tts speak` using `--language id` and `--speed 105`, saving to `public/vo/` in the project, and measure each file with `ffprobe`.
+
+- Narration voice rule (user's rule, final form 2026-12-06): every /motion video uses the creator's own real voice — he records himself reading the approved per-scene scripts, and those recordings are the voice-over. His reference master is the fixed recording at `assets/voice/creator-voice-master.mp3` (clean at the source, speech-to-noise 36.3 dB; light normalized copy alongside it). Workflow: after the Gate 1 script is approved, send the user the numbered per-scene script list to record (one file per scene, or one long take to be split); when the recordings arrive, clean them lightly only if needed (trim silence, loudnorm), measure each with ffprobe, and build scene timing and subtitle timing from his real audio exactly as with TTS files. The user cancelled voice cloning services (Fish Audio, 2026-12-06) — do not propose cloning again unless he reopens the topic. If a job has no user recording yet, fall back to the built-in TTS voice and state plainly in the Gate 4 spec that the narration is the built-in voice, not the user's. Never claim a video uses the user's voice when it does not.
+
+- Set each scene length to the audio length plus 0.8 seconds, in frames at 30 fps, so the picture and the voice stay in sync, and mount each audio file inside its own `Sequence` with the `Audio` component from `remotion`.
+
+- Render word by word sticker subtitles from the exact spoken script of each scene. Show four words at a time in the bottom left band, time the words in proportion to their length across the scene audio, make the word being spoken a green sticker and the spoken words white stickers, and keep the band clear of the presenter at the bottom right and of the card above it.
+
+- Keep the presenter at the bottom right near 252 pixels wide with a gentle bob and a spring entrance, and keep cards ending above the caption band.
+
+- Add a sound effects layer to every video (user's rule, 2026-12-06). Muse chooses and sources the sounds automatically; never ask the user to pick sounds. Map sounds to the motion beats: a whoosh on each scene transition, a pop on the card spring entrance, a soft tick or click on each checklist row, a sweep or ding on the keyword highlight, and a success chime on the closing call to action. Use recorded CC0 sound effects only (user's decision, 2026-12-06). The primary library is the Real SFX pack from Clipwing/skills (uisfx: 78 CC0 UI cues in 12 style packs, 936 MP3 files) stored under `public/sfx/clipwing/` in the project. The standard beat set, all from the minimal pack, sits directly in `public/sfx/`: `whoosh.mp3` (transition), `pop.mp3` (card entrance), `click.mp3` (checklist rows), `ding.mp3` (highlight), `success.mp3` (closing CTA) and `tick.mp3` (steps). Use these MP3 files; older locally synthesised WAV files with similar names in the same folder are not the standard set. other sounds must come from a verifiable CC0 source. Do not run the earshot tool for this pipeline, even though it is installed on the VM, and never use a sound whose licence cannot be verified. Note every sound's source in `ASSETS/CREDITS.md`. Mount each sound in its own Sequence at the exact frame of its beat with the Audio component, mixed well below the narration (about volume 0.2 to 0.35, narration always dominant), and list the chosen sounds per scene in the Gate 4 production spec. If no sound source is available on a job, say so honestly at Gate 4 instead of shipping a silent video without telling the user.
+
+## Check and deliver
+
+- Render three stills with `npx remotion still` across different scenes and read them back to check for overlaps between card, captions and presenter before the full render.
+
+- Fix any overlap by moving the captions or shrinking the card content, never by shrinking the subtitle text below a readable size.
+
+- Render the final video with `npx remotion render` to `out/` in the project with the h264 codec, then verify the file with `ffprobe` for duration, size and the presence of an audio stream.
+
+- Deliver the MP4 as an attachment in chat and state its duration, size, format and what is inside it, covering presenter, voice, subtitles, vectors and the engagement call to action.
+
+- Always deliver a ready-to-post package in the same message as the finished video, for YouTube Shorts and TikTok (user's rule, 2026-12-06). It contains exactly three things: one main title that is short, hook-driven and carries the topic keyword; a short description of 1 to 3 sentences in the video's language that ends with the same engagement call to action used inside the video; and 5 to 10 hashtags mixing the topic, the tool or brand, and discovery tags such as #Shorts and #FYP. Never deliver a finished video without this posting package.
+
+## HIDUP overlay — penonton merasa videonya hidup (the creator, 2026-12-08: "adaptasi ke semua skill")
+
+Companion skill `hidup_video` (`/hidup`) applies in full to every /motion production, specified at Gate 3 (storyboard) and Gate 4 (production spec) and re-checked at Gate 5 — it adds NO gate and removes or bypasses NONE.
+- **Presenter hidup:** Maskot Jangkar keeps his locked Master Character Reference — never redrawn — but gains life by transform/overlay only: breath scale on his bob cycle (≈3–4 s), a blink overlay every 2.5–5 s seeded, and an occasional glance aside on scene transitions. If a blink/breath treatment cannot be done without altering the locked asset, flag it at Gate 2 instead of improvising.
+- **Panggung jalan sendiri:** besides the existing two-layer parallax, every scene carries ≥1 ambient motion in the decor layer (plant sway, cloud drift, clock hand, blob breathing) at the background parallax speed — subtle enough that it is felt, not noticed.
+- **Suara hidup:** the existing CC0 SFX layer gains foley for on-screen contacts (card thock on landing, paper slide, checklist pen tick is already foley) plus a very low continuous room/stage tone under the narration so scene cuts never drop into dead digital silence; all sources stay CC0-only and are listed at Gate 4 as usual.
+- **Prop/kartu punya ingatan:** a card, checklist state, or vector prop that changes in a scene keeps that state in later scenes (checked rows stay checked) — tracked in the Continuity Ledger and re-checked at Gate 5.
+- **HIDUP Check at Gate 5:** muted 1× watch — any 3 s stretch with no presenter micro-motion AND no stage ambient motion fails; presenter blink/breath spot-check; room-tone continuity check. Report the result honestly in the Gate 5 report.
+
+## ASSET GATE — no "sudah render, ternyata tidak ada X" (the creator, 2026-12-08: "Catet di semua SKILL")
+
+Hard rule, applies before EVERY production in this skill, enforced inside the existing SOP gates (it does not replace or bypass any gate). The render is the LAST step, never the place where a missing asset is discovered ("udah render eh ternyata gag ada X" is a process failure, not bad luck).
+
+1. By Gate 3 at the latest, write a SPECIFIC named asset checklist for THIS video in its project folder (`ASSET-CHECKLIST.md`): the locked presenter, every vector/card per scene, every official brand asset, every technical visual/screenshot, every voice-over file per scene, every SFX file, fonts — named item by item, never as a category.
+2. Mark each item ADA (exists + verified — SVG parses, asset is the real official one, VO file measured with ffprobe, still read back) or BELUM. Every BELUM item is built/obtained AND verified BEFORE Gate 4's production spec is presented and BEFORE any full render starts. No exceptions for "small" items — small items are exactly the ones that get forgotten.
+3. Build priority for BELUM items follows evidence/data where it exists, not intuition or completeness. An item with no data behind it never jumps ahead of a data-backed item.
+4. A new asset idea that appears mid-production goes into the checklist file FIRST, with its status — never into memory or chat only. When an item is finished, update its status to ADA and record its file path in the checklist.
+5. If a missing asset is still discovered during or after rendering, stop, log it in the checklist as a gate failure, build and verify it, and repair only the affected scenes — then report it honestly at Gate 5.
+
+## Isaac Check — anti "kelihatan AI" (added 2026-12-08 at the creator's order, from @isaaccverse's "«Cinematic» is not a camera" video, analysed and verified against this pipeline)
+
+Run this 3-point check at Gate 2 (character), Gate 3 (storyboard) and Gate 5 (Final QC). It adapts Isaac's three mistakes for AI-video generators to this Remotion pipeline.
+
+1. **CHARACTER — one locked identity, never a guessing sheet.** The presenter comes ONLY from the Master Character Reference (Gate 2 lock) — never redrawn, never re-interpreted from a multi-pose sheet (Isaac: a 20-pose sheet = "twenty guesses"). The same rule covers any character or product visual generated or sourced for a scene: use ONE clean reference only — face/subject + full view, plain grey background, flat light — and write the identity down in words ("same person/object, not two": colours, marks, distinguishing features). A visual whose identity exists only as loose prose, with no single locked reference, fails Gate 2/3.
+2. **LOCATION / STAGE — the image wins over the sentence.** Isaac: writing "dark room at night" while attaching a noon photo produces noon — the reference image overrules the text, so fix the IMAGE, not the sentence. Here: any reference image, screenshot or asset placed in a scene overrules what the script or storyboard note says about it. Before Gate 3 approval, check every referenced asset against its scene text (time of day, lighting, setting, product state) — if they disagree, fix or replace the ASSET, never just reword the note and hope. The stage/palette state must likewise match the scene's stated mood (a night/horror beat never ships on the bright default stage state).
+3. **CAMERA — "cinematic" is NOT a camera spec.** The /motion stage is a static eye-level shot by design, so this rule binds every visual INSIDE the stage (illustrations, screenshots, product visuals, any generated imagery) and the storyboard's shot notes: never specify a visual with a mood word alone ("cinematic", "dramatic", "epic"). Every Gate 3 panel note must name all three, in this form: `angle · lens · light` — e.g. `low angle · 85mm equiv · hard sun, upper left`. Angle = low / eye-level / high / overhead, stated explicitly. Lens = focal-length equivalent (wide ≈ 24–35mm, normal ≈ 50mm, portrait/tele ≈ 85mm) matching the framing/crop chosen. Light = source + direction + hardness, consistent with this skill's one-light-system rule (top-left) unless the panel deliberately specifies otherwise. A panel missing any of the three fails Gate 3, and Gate 5 Final QC re-checks that the rendered scenes actually show the specified angle/lens/light.
+
+## SEND CHECK — bahan · cahaya · kamera, adapted to motion graphics (added 2026-12-08 at the creator's order "update ya", from @sendcr3ative's "Kota 3D pertama gue jelek" video, analysed and verified)
+
+Checked at Gate 3 (storyboard) and Gate 5 (final QC):
+1. **BAHAN → no large flat fills.** The stage paper, browser bar, cards and vector scenes carry subtle texture/grain and the established hard-offset shadow system — a big surface of one flat colour with no grain, shadow or tonal variation reads as "flat plastic" and FAILS. (Brand assets stay exact per the accuracy rules; this governs OUR drawn surfaces.)
+2. **CAHAYA → one light system, with bounce.** The locked top-left light system extends to a bounce tint: elements near a strongly coloured object pick up a faint tint of it (card edges, presenter shadow warmth), so light feels like it travels instead of only sticking. Flat, untinted, shadowless panels FAIL.
+3. **KAMERA → panels are framed, not pasted flat.** Internal visual panels/storyboard frames compose at the presenter's/subject's eye level with depth (foreground/mid/background) where the visual allows it; a video where every panel is the same flat straight-on paste FAILS (cross-checks the Isaac Check at Gate 3).
+
+## SOP Video Storytelling adaptation
+
+- Follow the user's SOP Video Storytelling document (`docs/sop-video-storytelling.docx`) as adapted here for the Remotion motion graphics pipeline. The SOP was written for 3D cinematic storytelling, so apply its gates, story rules, subtitle system, character lock and QC, and adapt only the parts that assume a video generator.
+
+- Run five approval gates in order and never skip one. Use only the three statuses from the SOP, which are APPROVE, REVISE and REGENERATE.
+
+- The gates are never automatic (user's clarification, 2026-12-06). Never auto-run, auto-approve or bypass Gates 1 to 5, and never start building, recording voice-over or rendering before the user approves each gate in order. The user's "berjalan otomatis tanpa konfirmasi" instruction applies only to saving the image asset rules (the brand accuracy rule and the technical accuracy rule) into this skill without a confirmation message. It does not apply to gate approvals, which always wait for the user.
+
+  - Gate 1, Story Gate. After the intake checklist, present the concept package and wait for approval before building anything. Cover the title, the main genre and any supporting genre from the SOP genre list, the target audience emotion, mood, premise, main conflict, the full script, the ending, and the closing engagement question or call to action.
+  - Gate 2, Character Gate. Lock the presenter to the Master Character Reference, meaning the Jangkar mascot with black spiky hair, black glasses, brown eyes, orange polo with turquoise trim and chest logo, black watch on the left wrist, tool belt and blue pants. Never redraw or alter the mascot, and present one sample still showing the subtitle style on a representative frame.
+  - Gate 3, Storyboard Gate. Present one still per scene as the storyboard sheet, with the shot note for each panel. In this pipeline every shot is a static eye-level stage shot, and rhythm comes from cuts between scenes every 2 to 10 seconds, following Bab 14 of the SOP.
+  - Gate 4, Production Gate. Present the per scene production spec before the full render, covering narration text, voice file, vector used, headline, subtitle highlights, scene duration, transition and the sound effects chosen for that scene.
+  - Gate 5, Final QC Gate. Check the finished video against the adapted QC checklist below and report the result honestly, naming any scene that fails.
+
+- Pick one main genre before the Story Gate, following Bab 2 of the SOP. Let the genre drive narration style, subtitle emphasis and ending, and use the Bab 7 subtitle adaptation for that genre, such as keyword highlighting and clear information hierarchy for Educational Storytelling.
+
+- Keep the story rules from Bab 1 and Bab 5 of the SOP. Hook in the first 1 to 3 seconds, a clear cause and effect chain, a payoff that answers the hook, no empty clickbait, facts kept separate from fiction, and a specific closing question or call to action that gives the audience a reason to respond.
+
+- Keep a simple Continuity Ledger per scene in the project notes, covering presenter position and pose, stage and palette, props and vectors, narration, and subtitle style ID, and recheck it at the Final QC Gate.
+
+- Render the master at 1080 by 1920 following Bab 7 and Bab 10 of the SOP. Compose at 720 by 1280 and render with `--scale=1.5`, then verify the output size with `ffprobe`.
+
+- Check the safe zone with an overlay still at the Final QC Gate, using the SOP Universal Safe Zone scaled to the working canvas, which is x 80 to 592 and y 192 to 832 on a 720 by 1280 canvas. Report honestly which elements sit outside that conservative zone, such as the top stage pill, the bottom caption band and the presenter, and never claim the safe zone passed when it did not, following Bab 11 of the SOP. Keep information critical text, meaning headline keywords, card content and the call to action, away from the far right interaction strip whenever the layout allows it.
+
+- Apply the adapted Final QC checklist before delivery. Character matches the Master Character Reference in every scene, story structure is complete from hook to payoff, audio is clear and continuous, sound effects are present on the motion beats and mixed below the narration without masking any word, subtitle text is accurate against the audio with no typos, every subtitle word is in sync and never appears before its voice, the hybrid sticker and kinetic system is consistent with at most two lines at a time, transitions are clean hard cuts, all motion follows the standard easing with two layer parallax and one consistent light direction for shadows in every scene, and the master is vertical 1080 by 1920 with an audio stream present.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Websites
+
+- [ManyPixels Gallery](https://www.manypixels.co/gallery) for free vector illustrations when the user asks for external assets. Download the SVG files behind the gallery images and record each title and style in the project credits file.
+
+- [Storyset](https://storyset.com/) for free animated style illustrations when the user asks for them. Remember that free use needs attribution on screen or in the credits.
+
+## Alternatives for better results
+
+- Offer a 60 second cut when the checked duration is near 90 seconds and the user plans to post on TikTok or Reels, and keep the long version as the master.
+
+- Draw a missing vector yourself in the same palette instead of mixing in an external asset with a different style, when only one or two illustrations are missing.
