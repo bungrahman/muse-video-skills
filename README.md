@@ -28,15 +28,15 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 
 | Production | Skill(s) | Format | What it demonstrates |
 |---|---|---|---|
-| "Ada yang Ikut Jaga di Pos Ronda" — Part 1 | `/roblox` | 55.0s · 720x1280 · 30fps | The opener of a 3-part village-horror series: first-person POV narration with voiced dialog, locked character voices, kinetic sticker captions, mandatory theme music |
-| "Penjaga Terakhir" — Part 3 of the same series | `/roblox` + `/hidup` | 56.5s · 720x1280 · 30fps | The /hidup overlay's first full application on top of /roblox: breathing and blinking, reaction delays, living night ambience, props that keep their state across beats |
-| Pos Ronda stickman test v2 | `/stickman` | 29.12s · 720x1280 | A minimal line-art night-watch story drawn purely with code, shot with the 2D camera system (wide / medium / close-up / macro) |
-| "Cara Membuat Motion Grafis" | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
-| Onthel village-ride test | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
-| PhoneBot presenter replacement | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
+| ["Ada yang Ikut Jaga di Pos Ronda" — Part 1](examples/roblox-ikut-jaga-part1.mp4) | `/roblox` | 55.0s · 720x1280 · 30fps | The opener of a 3-part village-horror series: first-person POV narration with voiced dialog, locked character voices, kinetic sticker captions, mandatory theme music |
+| ["Penjaga Terakhir" — Part 3 of the same series](examples/hidup-ikut-jaga-part3.mp4) | `/roblox` + `/hidup` | 56.5s · 720x1280 · 30fps | The /hidup overlay's first full application on top of /roblox: breathing and blinking, reaction delays, living night ambience, props that keep their state across beats |
+| [Pos Ronda stickman test v2](examples/stickman-pos-ronda-v2.mp4) | `/stickman` | 29.12s · 720x1280 | A minimal line-art night-watch story drawn purely with code, shot with the 2D camera system (wide / medium / close-up / macro) |
+| ["Cara Membuat Motion Grafis"](examples/motion-cara-membuat-motion-grafis.mp4) | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
+| [Onthel village-ride test](examples/onthel-keliling-kampung.mp4) | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
+| [PhoneBot presenter replacement](examples/gantipresenter-phonebot.mp4) | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
 | — | `/color-pencil` | — | No example yet — the newest skill; its first production is still pending |
 
-> **Honest note:** the videos themselves are **not hosted in this repo** — media files are excluded by design (see `.gitignore`). The skills are the recipes; the productions above are what came out of them.
+> **Honest note:** one example video per skill **is included in this repo** under [`examples/`](examples/) — click a production title above to watch it. Full production outputs and working files are not kept here; media files are excluded elsewhere by design (see `.gitignore`). The skills are the recipes; these productions are what came out of them.
 
 ## The shared quality system
 

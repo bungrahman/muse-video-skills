@@ -1,6 +1,7 @@
 *.mp4
 *.wav
 *.mp3
+!examples/*.mp4
 node_modules/
 out/
 frames/
