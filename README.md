@@ -10,9 +10,33 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
+
+
+https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
+
+
+https://github.com/user-attachments/assets/b9169ac3-3b6d-4483-9329-c9391a276170
+
+
+
+https://github.com/user-attachments/assets/c995368c-cb64-48e7-8cbf-6ad2100082f6
+
+
+
+https://github.com/user-attachments/assets/77db1f2c-dfe1-4eed-89a1-bb6eaede3516
+
+
+
+https://github.com/user-attachments/assets/40996adc-c3bd-44f7-8f16-f45b1eaf41df
+
+
+
+https://github.com/user-attachments/assets/70ec8414-d6bb-4667-a39b-19ef3327014d
+
 | Snippet | Skill |
 |---|---|
-| [/roblox — Ikut Jaga Part 1 highlight](examples/snippets/roblox-ikut-jaga-part1.mp4) | `/roblox` |
+
+ [/roblox — Ikut Jaga Part 1 highlight](examples/snippets/roblox-ikut-jaga-part1.mp4) | `/roblox` |
 | [/roblox + /hidup — Ikut Jaga Part 3 highlight](examples/snippets/hidup-ikut-jaga-part3.mp4) | `/roblox` + `/hidup` |
 | [/stickman — Pos Ronda v2 highlight](examples/snippets/stickman-pos-ronda-v2.mp4) | `/stickman` |
 | [/motion — Cara Membuat Motion Grafis highlight](examples/snippets/motion-cara-membuat-motion-grafis.mp4) | `/motion` |
