@@ -6,6 +6,10 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 > Catatan singkat (Bahasa Indonesia): Ini kumpulan skill produksi video untuk agen AI personal Muse. Setiap folder adalah satu format video lengkap dengan checklist, tabel scene, dan cek kualitasnya. Silakan adaptasi path, webhook, dan aset ke setup kamu sendiri.
 
+## Documentation / Dokumentasi
+
+📖 **Full usage guide (Bahasa Indonesia): [docs/PANDUAN.md](docs/PANDUAN.md)** — how to get and install these skills in Muse, how to use each command step by step (with example conversations), what you must adapt to your own setup, the shared quality system, and an FAQ/troubleshooting section.
+
 ## The skills
 
 | Command | Skill folder | What it makes |
@@ -34,6 +38,8 @@ Plus standing rules across the suite: theme-matched background music is mandator
 1. Clone this repo.
 2. Copy the skill folders you want from `skills/` into your own Muse custom-skills directory (e.g. `~/workspace/custom-skills/`).
 3. Ask Muse to use them — e.g. send `/roblox <your title>` in chat and Muse will run the skill's intake checklist.
+
+For the complete walkthrough — verification steps, per-skill usage, adaptation checklist, and troubleshooting — read the Indonesian guide: **[docs/PANDUAN.md](docs/PANDUAN.md)**.
 
 ## Adapt it to your setup
 
