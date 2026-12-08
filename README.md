@@ -82,6 +82,10 @@ These skills were written for one creator's pipeline, then sanitised for release
 - **Webhooks** — delivery can optionally POST a finished video to your own automation (the skills use an n8n webhook, shown as `<YOUR_N8N_WEBHOOK_URL>`); set your own URL and payload schema, and keep the "ask before sending" rule.
 - **Characters, voices, brand assets** — the cast names, TTS voice profiles, and mascot references inside the skills are the original creator's content; replace them with your own.
 
+## Contributing
+Satu lagi, skill-skill ini cuma sebatas kemampuan dan pengetahuan gue, yang bahkan bukan dari background editing video.
+Makanya kalau ada yang mau upgrade, benerin, atau nambahin biar makin bagus, gue welcome banget. Fork aja, oprek, syukur-syukur balik lagi jadi PR ke repo ini.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
