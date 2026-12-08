@@ -6,6 +6,19 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 > Catatan singkat (Bahasa Indonesia): Ini kumpulan skill produksi video untuk agen AI personal Muse. Setiap folder adalah satu format video lengkap dengan checklist, tabel scene, dan cek kualitasnya. Silakan adaptasi path, webhook, dan aset ke setup kamu sendiri.
 
+## Snippets — 8-second previews
+
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+
+| Snippet | Skill |
+|---|---|
+| [/roblox — Ikut Jaga Part 1 highlight](examples/snippets/roblox-ikut-jaga-part1.mp4) | `/roblox` |
+| [/roblox + /hidup — Ikut Jaga Part 3 highlight](examples/snippets/hidup-ikut-jaga-part3.mp4) | `/roblox` + `/hidup` |
+| [/stickman — Pos Ronda v2 highlight](examples/snippets/stickman-pos-ronda-v2.mp4) | `/stickman` |
+| [/motion — Cara Membuat Motion Grafis highlight](examples/snippets/motion-cara-membuat-motion-grafis.mp4) | `/motion` |
+| [/onthel — Keliling Kampung highlight](examples/snippets/onthel-keliling-kampung.mp4) | `/onthel` |
+| [/gantipresenter — PhoneBot highlight](examples/snippets/gantipresenter-phonebot.mp4) | `/gantipresenter` |
+
 ## Documentation / Dokumentasi
 
 📖 **Full usage guide (Bahasa Indonesia): [docs/PANDUAN.md](docs/PANDUAN.md)** — how to get and install these skills in Muse, how to use each command step by step (with example conversations), what you must adapt to your own setup, the shared quality system, and an FAQ/troubleshooting section.
