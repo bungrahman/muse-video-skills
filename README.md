@@ -83,8 +83,12 @@ These skills were written for one creator's pipeline, then sanitised for release
 - **Characters, voices, brand assets** — the cast names, TTS voice profiles, and mascot references inside the skills are the original creator's content; replace them with your own.
 
 ## Contributing
-Satu lagi, skill-skill ini cuma sebatas kemampuan dan pengetahuan gue, yang bahkan bukan dari background editing video.
-Makanya kalau ada yang mau upgrade, benerin, atau nambahin biar makin bagus, gue welcome banget. Fork aja, oprek, syukur-syukur balik lagi jadi PR ke repo ini.
+
+Contributions are very welcome.
+These skills reflect only my current ability and knowledge — and I don't come from a video editing background. I built them by learning as I went.
+So if you can make them better — fix something, improve a workflow, or add what is missing — please feel free to fork this repo, play around, and open a pull request.
+
+Let's learn together.
 
 ## License
 
