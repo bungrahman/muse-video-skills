@@ -190,3 +190,51 @@ Companion skill `hidup_video` (`/hidup`) applies in full to every /roblox produc
 - Verify the final MP4 with ffprobe (resolution, fps, duration, size, audio stream present) and state honestly: voice source (TTS vs user recording), music source, and any compromise.
 - Deliver the MP4 as an attachment WITH the ready-to-post package (title, 1–3 sentence description ending in the same engagement CTA, 5–10 hashtags) — the user's universal rule for every finished video. The hashtag set must ALWAYS include **#build_with_muse** (the creator, 2026-12-07).
 - Format master: 720x1280, 30 fps, H.264 + AAC unless the checklist says otherwise.
+
+## UJI PRO V3 STANDARD (approved 2026-12-08 — the craft baseline for every /roblox production)
+
+Proven across the three Uji Pro craft tests (project `projects/uji-pro-20dtk/` — modules `anim-v2.js`, `depth-pack.js`, `materials3.js`) and approved by the user as the standing baseline: "Lolos — jadikan standar pipeline". This section sits ON TOP of the Asset Gate, Isaac Check, Send Check and HIDUP overlay — where they state a principle, this section is its concrete, enforceable form.
+
+### MOVEMENT (anim-v2)
+
+- **Weighted walk cycle** (`walkParams`: bob, sway, weighted arm swing) — a gliding or sliding step reads as amateur instantly.
+- **Head leads the body:** on walks the head locks toward the light/camera (head-lock) and the body follows at ~0.38× — a body that turns first drags a dark, dead face through the frame (V2's Shot-1 face failure).
+- **Anticipation before sitting** (`sitParams`: bend/touch first, then settle bounce) — a character who snaps into a seat breaks physics belief.
+- **Heavy props are carried with TWO hands (the thermos rule)** and every prop is SET DOWN with visible contact, never teleported or vanished — the hands must honour the same prop continuity /hidup demands of the set.
+- **Glance-away-and-back pause before a dialog line** (`glanceAway`, ≥0.4 s hold) — people look away before they speak; a line delivered staring dead-ahead reads robotic.
+- **Emphasis lean-in + head-tilt on the beat's key line** (`emphasisLean`) — the body underlines the same sentence the caption highlights.
+- **Startle = rise + half-step BACK with weight shift** (`riseParams` + `startleParams`), staggered per character by the /hidup reaction delay — a flinch without displacement is a sticker, not a reaction.
+- **The antagonist gets ONE slow micro-movement before the sting** (`microTilt` head-tilt) — total stillness snapping to a jumpscare reads cheap; a creeping tilt builds the dread the sting releases.
+- **ZERO linear joint interpolation** — every joint moves on easing (`easeInOutCubic` / `springOut` / `easeOutBack`); linear joint motion is the single clearest "cheap render" tell.
+
+### CAMERA (camera-v2)
+
+- **Lens locked by function:** 35mm equiv for wide/establishing · 50mm for dialog · 85mm for close-ups and still-lock — one FOV for a whole video flattens every beat to the same emotional distance.
+- **DEFAULT FRAMING IS PULLED BACK (user note 2026-12-08, added the same day the standard was approved):** shots sit too close to the characters by default — pull the camera BACK so dialog and establishing framings are medium-wide: characters share the frame with their environment and the depth-pack stays visible around them (as a working guide, pull back roughly 20–30% beyond the Uji Pro V3 distances and keep a standing figure's head under ~⅓ of frame height in dialog shots). Tight framing is a RESERVED emphasis device — close-ups, the tight two-shot and the still-lock dread beat only — never the default distance for a whole block.
+- **Every camera move is motivated** (follows an actor, reveals an object, builds to the sting) — an unmotivated drift is decoration, not cinematography.
+- **TRUE OVER-THE-SHOULDER IS MANDATORY wherever dialog staging allows — and staging is DESIGNED for it:** dialog pairs sit FACE-TO-FACE ACROSS A TABLE so the OTS camera has somewhere to be. V1 lesson: side-by-side benches make a true OTS geometrically impossible; if the set forbids the shot, restage the set, never fake the shot.
+- **TWO-SHOT RULE:** every dialog block needs at least one frame with BOTH faces readable. A face-to-face pair geometrically cannot show both faces to any single camera (proven by facing dot-products in V3), so the approved cheat is PERMITTED: during the two-shot only, both heads cheat-yaw toward camera, enveloped in and out, bodies/benches/table continuity untouched — and its use MUST be disclosed in the delivery QC notes.
+- **One slow push-in runs across each dialog block**, tightening toward the climax — static dialog framing leaks the tension the scene is building.
+- **A foreground framing element** (post, gate, shoulder, wall lip) appears in ≥2 shots — empty flat foregrounds are why renders read as "stage", not "place".
+- **Still-lock is reserved for dread/emphasis beats**, shot from a LOW angle when a figure must dominate — and dominance is measured, not maximal: the Sosok fills ~35–40% of frame, never ~50% crowding the cast out of their own scare.
+
+### SET DEPTH (depth-pack)
+
+- **Standing depth checklist for lived-in sets** (from `depth-pack.js`, adapted per location, never a bare stage): floor covering (tikar) · heat source + vessel (tungku + teko) · hanging lamp WITH visible cord + light cone · crate + cups · fence + gate · background house with LIT window + clothesline · ground stones + puddle · fireflies/ambient particles · seating props · broom.
+- **VISIBILITY RULE:** every depth item must be VISIBLE in at least one FINAL frame, or it is flagged "partial" in the delivery — an asset nobody can see does not exist (V1 built sandals and a lit window that never landed in a single final frame).
+
+### MATERIALS (first BAHAN pass — the concrete form of Send Check point 1)
+
+- **Procedural canvas textures** with grain, dirt and roughness variation are applied to wood (planks/bench/table), ground (dirt mottling), cloth (weave on the lead's shirt, plaid on the partner's) and roofs/house walls (grime) — `materials3.js` is the reference implementation; no large flat fills ship.
+- **Locked-design exceptions** are allowed ONLY as character design and must be named as exceptions in the delivery (the Sosok's white sheet stays flat — that flatness IS the character).
+
+### LIGHT
+
+- **Three-part rig:** key = a practical in-scene source (the hanging lamp) · hemisphere sky ambient · warm BOUNCE FILL tinted by the ground/wood colour, placed low and front — the Send Check bounce principle, made concrete.
+- **No dialog face may fall to silhouette** in any checked frame; when a walk crosses dark ground, a fill rides on the camera side of the actor's facing (the walkFill pattern).
+- **Reflective props sit ON their surface:** check the surface height before placing them (V2's puddle sat at y 0.012 under a road slab topping at y 0.05 — half-buried, its reflection invisible). A puddle lives inside the key light's wedge and carries an elongated, flicker-synced reflection streak — bright core + smear aimed along the lamp direction — that still reads in a single still.
+
+### QC PROOF RULE (the V3 rule — overrides any looser reading of the QC section)
+
+- **Every "fixed / passed / visible" claim in a delivery must be proven on frames EXTRACTED FROM THE FINAL RENDERED MP4** (ffmpeg grabs at named timestamps), never from one-off pre-render stills — the sequential render can and does diverge from single stills (V2's Shot-1 face-lighting claim passed in stills and failed in the final file).
+- **The delivery report lists the evidence timestamp for each claim** (e.g. "two-shot: t9.5 & t11.0"); anything that cannot be proven this way is reported as partial, honestly.
