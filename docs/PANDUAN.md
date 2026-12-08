@@ -215,6 +215,20 @@ Kamu:  1A 2B
 Muse: (mengirim tabel scene untuk persetujuan)
 ```
 
+### 3.8 Contoh hasil nyata — satu contoh terbaik per skill
+
+Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
+
+- **`/roblox` — "Ada yang Ikut Jaga di Pos Ronda", Part 1** (55,0 detik, 720x1280, 30fps). Pembuka seri horor desa 3 bagian. Perhatikan: narasi POV orang pertama yang menyambung ke dialog bersuara, suara tokoh yang terkunci, caption stiker kinetik per kata, dan musik tema yang wajib ada — semua ciri khas pipeline /roblox murni.
+- **`/hidup` — "Penjaga Terakhir", Part 3 seri yang sama** (56,5 detik, 720x1280). Ini penerapan penuh pertama overlay /hidup di atas /roblox. Perhatikan: tokoh bernapas dan berkedip, ada jeda reaksi sebelum merespons, ambien malam yang hidup, dan properti yang ingat keadaannya antaradegan — bandingkan rasanya dengan Part 1 yang belum memakai /hidup.
+- **`/stickman` — Tes Pos Ronda stickman v2** (29,12 detik, 720x1280). Cerita jaga malam bergaya garis minimal yang digambar murni dengan kode. Perhatikan sistem kamera 2D-nya: pergantian framing wide / medium / close-up / macro yang membuat gambar sederhana tetap terasa sinematik.
+- **`/motion` — "Cara Membuat Motion Grafis"** (99,47 detik, 1080x1920). Penjelasan motion graphics resolusi penuh yang melewati kelima gerbang persetujuan. Perhatikan: presenter maskot yang terkunci dan tidak berubah rupa, tipografi kinetik, dan subtitle stiker kata per kata.
+- **`/onthel` — Tes gowes keliling kampung** (10,0 detik, 720x1280). Gowes santai dari kampung menuju sawah berpetak. Perhatikan detail sepedanya: roda berjari-jari yang berputar dengan pedal dan kaki yang sinkron, plus kamera ikuti bergaya game.
+- **`/gantipresenter` — Edit PhoneBot** (58,4 detik). Video presenter yang sudah ada diedit ulang: presenter aslinya diganti maskot animasi 3D yang berperan sebagai streamer, audio diganti dubbing Bahasa Indonesia, subtitle dibakar ke video. Hasilnya diverifikasi frame demi frame — tidak ada satu pun sisa presenter asli yang bocor.
+- **`/color-pencil` — belum ada contoh produksi.** Ini skill terbaru di repo ini; produksi pertamanya masih ditunggu. Baris ini akan diisi begitu contoh pertamanya jadi — kami tidak mengarang contoh yang belum ada.
+
+> **Catatan jujur:** file videonya sendiri **tidak disimpan di repo ini** — file media memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
+
 ---
 
 ## 4. Menyesuaikan ke setup sendiri (WAJIB dibaca)
