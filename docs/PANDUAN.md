@@ -122,11 +122,11 @@ Muse: (mengirim tabel scene untuk persetujuan)
 
 **Sintaks:** `/motion <judul>`
 
-**Alurnya berbeda dan paling ketat.** Setelah checklist awal (format, genre, durasi, palet warna, gaya visual), produksi melewati **5 gerbang persetujuan (SOP gates)** — dan Muse **tidak boleh** melewati satu pun tanpa persetujuanmu:
+**Semua skill sekarang memakai sistem gerbang (gate)** — masing-masing 5 gerbang yang disesuaikan dengan pipelinenya, dan Muse **tidak boleh** melewati satu pun tanpa persetujuanmu (jawabanmu di tiap gerbang: setuju / revisi / buat ulang). Untuk `/motion`, setelah checklist awal berkode (format, genre, durasi, palet warna, gaya visual), gerbangnya adalah:
 
 1. **Gate Story** — cerita/naskah disetujui dulu.
 2. **Gate Character** — desain presenter maskot dikunci (maskot tidak digambar ulang di tengah jalan).
-3. **Gate Storyboard** — panel demi panel disetujui.
+3. **Gate Storyboard** — khusus `/motion` cukup **satu gambar preview** (satu still scene yang mewakili) + catatan shot per panel, karena panggungnya statis dan sama di semua scene. Skill lain menampilkan **gambar storyboard lengkap** (satu still per scene) di gerbang ini.
 4. **Gate Production** — keputusan produksi akhir (termasuk sumber suara: rekaman suaramu sendiri atau TTS — Muse wajib jujur soal ini).
 5. **Gate Final QC** — hasil akhir ditonton dan diperiksa sebelum dinyatakan selesai.
 
@@ -148,7 +148,7 @@ Muse: GATE 2 — CHARACTER: ...
 
 **Sintaks:** `/onthel <judul atau topik>`
 
-**Alurnya:** meniru pola ringan `/roblox` (satu checklist berkode, satu tabel scene), tapi dunia dan tokohnya berbeda total: kampung kecil Indonesia, pengendara berproporsi manusia, dan sepeda onthel klasik yang detail (roda berjari-jari berputar, pedal dan kaki sinkron). Cocok untuk cerita keseharian, nostalgia, dan keliling kampung.
+**Alurnya:** meniru pola `/roblox` (checklist berkode, lalu tabel scene + gambar storyboard di gerbangnya masing-masing — total 5 gerbang persetujuan), tapi dunia dan tokohnya berbeda total: kampung kecil Indonesia, pengendara berproporsi manusia, dan sepeda onthel klasik yang detail (roda berjari-jari berputar, pedal dan kaki sinkron). Cocok untuk cerita keseharian, nostalgia, dan keliling kampung.
 
 **Contoh percakapan:**
 

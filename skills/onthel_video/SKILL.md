@@ -1,10 +1,24 @@
 # Onthel-Life-Style 3D Video (/onthel)
 
+## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+
+SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
+- Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
+- The user answers with one of three statuses only: APPROVE, REVISE, or REGENERATE.
+- Work belonging to a later gate never starts before the current gate is APPROVED. A REVISE/REGENERATE re-presents that same gate, not the next one.
+- The existing ASSET GATE, Isaac Check, SEND CHECK and HIDUP overlay live INSIDE these gates (noted per gate below); they are never a reason to skip a gate.
+
+- **Gate 1 — Checklist Gate:** the coded intake checklist, presented alone.
+- **Gate 2 — Asset & Character Gate:** the per-video ASSET-CHECKLIST.md is complete; rider/bike builders (spoked wheels, pedal-leg sync), town kits and props are built and verified on read-back stills; rider identities locked.
+- **Gate 3 — Scene Table & Storyboard Gate:** the scene table for videos >30 s, with per-beat camera (angle · lens · light, Isaac Check) and a HIDUP line per beat — presented WITH storyboard images: one verified still per scene, assembled as a storyboard sheet next to the table. No render before approval.
+- **Gate 4 — Production Gate:** VO measured, per-scene stills checked, music/SFX chosen (CC0 only) — full production spec presented before the full render.
+- **Gate 5 — Final QC Gate:** QC proven on frames from the FINAL MP4, posting package delivered, then the n8n Kirim/Jangan kirim ask.
+
 ## Command and scope
 
 - Start this workflow when the user sends `/onthel` followed by a video title/topic, or says "bikin video onthel" plus a title.
 - This is an ADAPTATION of the `/roblox` Three.js pipeline (same render pattern, camera library, caption/music/QC rules), but with a completely different art direction: **Onthel Life: Street Bike-inspired**, NOT Roblox.
-- Flow is light like `/roblox`: one coded intake checklist, one scene table for videos >30s, build, QC, deliver. NO five `/motion` SOP gates.
+- Flow mirrors `/roblox` (coded intake checklist, scene table for videos >30s, build, QC, deliver) and now runs its own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order) — not a copy of /motion's SOP gates.
 - Legal/originality: inspired by the game's world and mood only. Never rip the game's assets, models, logo, music or UI. Every model (bike, character, village, rice fields, beach) is original code built in Three.js.
 
 ## Art direction — Onthel, not Roblox (locked by the creator 2026-12-07)

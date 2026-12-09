@@ -59,6 +59,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 
 All skills share one quality stack, developed from real production failures:
 
+0. **Gate System (all skills)** — every skill runs five named approval gates adapted to its own pipeline (checklist/intake → assets & character → scene table **with storyboard images** → production → final QC). No gate is skipped or auto-approved; the user answers APPROVE, REVISE, or REGENERATE at each one. Exception: `/motion`'s storyboard gate presents a single preview image instead of a per-scene storyboard sheet, because its stage is the same static shot in every scene.
 1. **Asset Gate** — before any scene table or render, a per-video `ASSET-CHECKLIST.md` lists every needed asset item-by-item as present/missing; every missing item is built and verified on a read-back still *before* rendering. No more "rendered already, turns out X doesn't exist".
 2. **Isaac Check** — anti-"looks AI" discipline: one locked character identity (never a guessing sheet), the reference image wins over contradicting text, and every beat names its camera as *angle · lens · light* — "cinematic" is not a camera spec.
 3. **Send Check** — materials, light, camera: no flat colours (every material gets noise/dirt/roughness variation), light must bounce (key + sky + coloured bounce fill), camera at eye level looking *into* the space.

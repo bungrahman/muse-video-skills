@@ -1,11 +1,25 @@
 # Color Pencil Video (/color-pencil)
 
+## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+
+SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
+- Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
+- The user answers with one of three statuses only: APPROVE, REVISE, or REGENERATE.
+- Work belonging to a later gate never starts before the current gate is APPROVED. A REVISE/REGENERATE re-presents that same gate, not the next one.
+- The existing ASSET GATE, Isaac Check, SEND CHECK and HIDUP overlay live INSIDE these gates (noted per gate below); they are never a reason to skip a gate.
+
+- **Gate 1 — Checklist Gate:** the coded intake checklist, presented alone.
+- **Gate 2 — Asset & Style Gate:** the per-video ASSET-CHECKLIST.md is complete; character drawing functions, expression sets, backgrounds, props and the named-colour palette are built and verified on read-back stills (line-boil/hatching sample included).
+- **Gate 3 — Scene Table & Storyboard Gate:** the scene table with per-shot camera (angle · lens equivalent · light, Isaac Check) and a HIDUP line per shot — presented WITH storyboard images: one verified still per shot/scene, assembled as a storyboard sheet next to the table. No render before approval.
+- **Gate 4 — Preview/Production Gate:** the preview (mandatory for longer videos) plus the full production spec, presented and approved before the full render.
+- **Gate 5 — Final QC Gate:** the three separate QC checks proven on the final file, posting package delivered, then the n8n Kirim/Jangan kirim ask.
+
 ## Command and scope
 
 - Start this workflow when the user sends `/color-pencil` followed by a video title/topic, or says "bikin video pensil warna" plus a title.
 - This is a hand-drawn-look 2D video pipeline: every frame is drawn with CODE (Canvas 2D rendered headlessly, the same engine family as `/stickman`) but finished to look like a **colored-pencil drawing on paper** — visible pencil strokes, hatched shading, paper grain, colors that never fully cover the paper.
 - It is NOT generative video and uses no video-generation credits. All drawings are original code drawings; never trace or copy an existing artist's work, character, or a copyrighted illustration.
-- Flow mirrors `/stickman`: two-step coded intake, scene table, preview gate for longer videos, three separate QC checks, delivery with the universal posting package. NO five `/motion` SOP gates.
+- Flow mirrors `/stickman`: two-step coded intake, scene table, preview gate for longer videos, three separate QC checks, delivery with the universal posting package — formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order), not a copy of /motion's SOP gates.
 
 ## Art direction — colored pencil on paper (locked)
 

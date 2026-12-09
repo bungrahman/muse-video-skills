@@ -1,5 +1,19 @@
 # Stickman Video (/stickman)
 
+## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+
+SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
+- Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
+- The user answers with one of three statuses only: APPROVE, REVISE, or REGENERATE.
+- Work belonging to a later gate never starts before the current gate is APPROVED. A REVISE/REGENERATE re-presents that same gate, not the next one.
+- The existing ASSET GATE, Isaac Check, SEND CHECK and HIDUP overlay live INSIDE these gates (noted per gate below); they are never a reason to skip a gate.
+
+- **Gate 1 — Checklist Gate:** the coded intake checklist, presented alone.
+- **Gate 2 — Rig & Asset Gate:** the per-video ASSET-CHECKLIST.md is complete; rig/cast drawing functions, expression sets, backgrounds and props are built and verified on read-back stills; character identities locked to the rig.
+- **Gate 3 — Scene Table & Storyboard Gate:** the scene table with per-shot camera preset (angle · lens equivalent · light, Isaac Check) and a HIDUP line per shot — presented WITH storyboard images: one verified still per shot/scene, assembled as a storyboard sheet next to the table. No render before approval.
+- **Gate 4 — Preview/Production Gate:** the 20-second preview (mandatory for >60 s and long-form) is presented and approved, plus the full production spec, before the full render starts.
+- **Gate 5 — Final QC Gate:** the three separate QC checks proven on the final file, posting package delivered, then the n8n Kirim/Jangan kirim ask.
+
 Adapted by Muse for the creator (2026-12-07) from ONE style of the open-source
 `kaomei/stickman-video-director` repo (MIT): **B1 · Minimal Line Art**, Code Engine
 route only. Everything below is rewritten for the creator's stack, language and rules —
@@ -17,7 +31,7 @@ files). Source: https://github.com/kaomei/stickman-video-director
   animated programmatically, rendered locally. NEVER the Model Engine route —
   no Google Flow, no video-generation credits, no reroll gambling.
 - Flow is light like `/roblox`: two-step coded intake, scene table, a 20-second
-  preview gate for longer videos, build, QC, deliver. No five SOP gates.
+  preview gate for longer videos, build, QC, deliver — now formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order); it does not copy /motion's SOP gates.
 - Originality (hard rule): every drawing is original code. Do NOT copy the
   upstream "Ryan V4" character, its script, poses or props; do NOT imitate a
   named channel's exact look; never redistribute Apple fonts (Chalkboard etc.) —

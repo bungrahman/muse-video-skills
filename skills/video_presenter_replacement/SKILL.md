@@ -1,10 +1,24 @@
 # Video Presenter Replacement (Ganti Presenter Video)
 
+## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+
+SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
+- Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
+- The user answers with one of three statuses only: APPROVE, REVISE, or REGENERATE.
+- Work belonging to a later gate never starts before the current gate is APPROVED. A REVISE/REGENERATE re-presents that same gate, not the next one.
+- The existing ASSET GATE, Isaac Check, SEND CHECK and HIDUP overlay live INSIDE these gates (noted per gate below); they are never a reason to skip a gate.
+
+- **Gate 1 — Edit Concept Gate:** source video probed (ffprobe) and analysed; what gets replaced (presenter ranges, dub source: user's recording or TTS, subtitle plan) is presented and approved before any building.
+- **Gate 2 — Character Gate:** the animated mascot clip/variant is produced, verified on read-back frames (SEND CHECK applied) and approved by the user; mascot identity locked for the whole job.
+- **Gate 3 — Segment Map & Storyboard Gate:** the per-segment map — presenter-appearance map of the source, clean footage chosen per segment (plus substitutes/patches for presenter ranges), dub lines and subtitle timing — presented WITH storyboard images: one representative frame per segment (source frame + mascot composite preview) assembled as a storyboard sheet next to the map, and approved.
+- **Gate 4 — Production Gate:** the ASSET-CHECKLIST.md is fully ADA and the per-segment production spec is presented before the full edit render starts.
+- **Gate 5 — Final QC Gate:** frame-by-frame presenter-leak QC on the final file, posting package delivered with the video.
+
 ## Scope and trigger
 
 - Start this workflow when the user uploads an existing video and asks to replace its presenter with their mascot, or when the user sends the command `/gantipresenter` with a video.
 
-- Treat this as an edit of the original video, never as a motion graphics rebuild. Do not use Remotion, do not run the `/motion` intake checklist, and do not run the five SOP gates from the `motion_graphics_video` skill.
+- Treat this as an edit of the original video, never as a motion graphics rebuild. Do not use Remotion and do not run the `/motion` intake checklist or its SOP gates — instead this skill runs its OWN five adapted gates (see GATE SYSTEM below, added 2026-12-09 at Bung's order that ALL skills have gates; this supersedes the earlier no-gates rule for this skill).
 
 - Keep the original content footage as the visual source. Replace only the presenter, the spoken audio, and the subtitles, unless the user asks for more.
 
