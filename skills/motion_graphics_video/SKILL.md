@@ -4,61 +4,72 @@
 
 - Start this workflow when the user sends the command `/motion` followed by a video title, or an equivalent phrase such as "bikin motion" plus a title.
 
-- Ask back before any production work. Send one checklist message with the seven choices below and wait for the user to check or edit it, unless the user already gave a choice in the command or says to use the defaults.
+- Ask back before any production work. Send one checklist message with the coded choices below and wait for the user to reply in code, unless the user already gave a choice in the command or says to use the defaults.
+
+- CODED REPLY RULE (user's order, 2026-12-09): the expected reply is short codes only, in the form `1A 2B 3A` — number = question, letter = option. Never present the old checkbox `[ ]` checklist. Mark the default for each question, tell the user that any question they omit stays on its default, and that `gas` alone means all defaults. Parse a coded reply as the complete spec; only ask again if a code is invalid or ambiguous.
 
 - Pre-check any choice the user already stated in the command and only ask about the ones still missing.
 
 ```
 JUDUL: <judul dari command>
+Balas pakai kode aja, misal: 1A 2B 3A — yang nggak disebut = default. "gas" = semua default.
+
 1) FORMAT & PANGGUNG
-   [ ] Vertikal 9:16 720x1280, panggung Kertas Grid + Browser Bar (default)
-   [ ] Vertikal 9:16, panggung Polos Studio
-   [ ] Horizontal 16:9 1280x720, panggung Kertas Grid + Browser Bar
-   [ ] Kotak 1:1 1080x1080, panggung Kertas Grid + Browser Bar
+   1A Vertikal 9:16 720x1280, panggung Kertas Grid + Browser Bar (default)
+   1B Vertikal 9:16, panggung Polos Studio
+   1C Horizontal 16:9 1280x720, panggung Kertas Grid + Browser Bar
+   1D Kotak 1:1 1080x1080, panggung Kertas Grid + Browser Bar
+   1E Vertikal 9:16, panggung Polos Studio + Visual Topik per Scene — every scene carries a big topic-matched main visual panel mid-stage (silhouette/generated image or topic SVG; see the per-scene topic visual rule). User-approved on the Rajab Isra Mi'raj sample, 2026-12-09: "nah gitu sesuai tema".
 2) JENIS ENGAGEMENT
-   [ ] Komentar kata kunci + pilih nomor (default)
-   [ ] Komentar pertanyaan terbuka
-   [ ] Save dan Share
-   [ ] Follow
-   [ ] Polling
+   2A Komentar kata kunci + pilih nomor (default)
+   2B Komentar pertanyaan terbuka
+   2C Save dan Share
+   2D Follow
+   2E Polling
 3) DURASI
-   [ ] Ikuti suara, sekitar 90 detik (default)
-   [ ] 60 detik
-   [ ] 30 detik
-   [ ] Custom, isi sendiri
+   3A Ikuti suara, sekitar 90 detik (default)
+   3B 60 detik
+   3C 30 detik
+   3D Custom, isi sendiri
 4) PALET WARNA
-   [ ] Hijau Sage (default) #6da544, #f2c94c, #1d2a30, #fffef6, #f2762e
-   [ ] Biru Langit
-   [ ] Oranye Jangkar
-   [ ] Custom, isi sendiri
+   4A Hijau Sage (default) #6da544, #f2c94c, #1d2a30, #fffef6, #f2762e
+   4B Biru Langit
+   4C Oranye Jangkar
+   4D Custom, isi sendiri
 5) ELEMEN WHITEBOARD (tidak wajib)
-   [ ] Tanpa whiteboard (default)
-   [ ] Pakai whiteboard
+   5A Tanpa whiteboard (default)
+   5B Pakai whiteboard
 6) GENRE
-   [ ] Rekomendasi Muse dari judul (default, sesuai SOP Bab 2)
-   [ ] Horror & Mystery
-   [ ] Comedy
-   [ ] Drama & Emotional
-   [ ] Adventure & Fantasy
-   [ ] Thriller & Suspense
-   [ ] Folklore, Legend & History
-   [ ] Educational Storytelling
-   [ ] Sci-Fi
-   [ ] Slice of Life
-   [ ] Hybrid Genre
+   6A Rekomendasi Muse dari judul (default, sesuai SOP Bab 2)
+   6B Horror & Mystery
+   6C Comedy
+   6D Drama & Emotional
+   6E Adventure & Fantasy
+   6F Thriller & Suspense
+   6G Folklore, Legend & History
+   6H Educational Storytelling
+   6I Sci-Fi
+   6J Slice of Life
+   6K Hybrid Genre
 7) GAYA VISUAL TEKNIS (untuk scene teknis)
-   [ ] Campuran, Muse putuskan per scene dan tunjukkan di Storyboard Gate (default)
-   [ ] Mock UI produk
-   [ ] Diagram / skema
-   [ ] Screenshot produk asli
-PRESENTER: Maskot Jangkar (default) atau tanpa presenter
-NARASI: Bahasa Bayi Indonesia (default) atau gaya lain
-SUARA NARASI: Rekaman suara the creator sendiri membaca naskah (default)
+   7A Campuran, Muse putuskan per scene dan tunjukkan di Storyboard Gate (default)
+   7B Mock UI produk
+   7C Diagram / skema
+   7D Screenshot produk asli
+8) PRESENTER
+   8A Maskot Jangkar (default)
+   8B Tanpa presenter
+9) NARASI
+   9A Bahasa Bayi Indonesia (default)
+   9B Gaya lain, isi sendiri
+10) SUARA NARASI
+   10A Rekaman suara Ujang sendiri membaca naskah (default)
+   10B TTS bawaan (fallback, dinyatakan plain di Gate 4)
 ```
 
-- Treat the checked answers as the spec for the whole job. Do not silently change format, engagement type, duration or palette later.
+- Treat the coded answers as the spec for the whole job. Do not silently change format, engagement type, duration or palette later.
 
-- The whiteboard element is optional and never mandatory (user's rule, 2026-12-06). Only include a whiteboard when the checklist says "Pakai whiteboard"; otherwise design the scenes without one and never add it on your own initiative.
+- The whiteboard element is optional and never mandatory (user's rule, 2026-12-06). Only include a whiteboard when the coded reply selects 5B "Pakai whiteboard"; otherwise design the scenes without one and never add it on your own initiative.
 
 - Genre is a checklist choice (added by the user, 2026-12-06). If the user picks a genre, follow that genre, following Bab 2 of the SOP. If the user leaves it on the default, analyse the title, recommend the best genre, and explain the genre, mood, main conflict and engagement potential in the Gate 1 package. The approved genre drives narration style, the Bab 7 subtitle adaptation, mood, colour mood, editing rhythm and the ending, and never change the genre after the Story Gate is approved without the user's consent.
 
