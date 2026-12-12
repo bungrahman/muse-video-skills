@@ -266,6 +266,18 @@ toward a focal (phi) point, with easing — never a whole-video single framing.
   the drone/bed ducks before a reveal; a thin heartbeat may ride a push-in.
   A knock that is far in picture but loud/dry in audio (or the reverse) is a
   QC fail.
+- **FRONTAL EXPLANATION ZOOM RULE (the creator, 2026-12-13: "angle kameranya loh"):**
+  in BOTH B1 Kertas and B2 Kartu di Dunia, any zoom/push-in on readable
+  explanation material — a drawn diagram, evidence prop with labels, chart,
+  sign, or cutaway panel — must END FRONT-ON to that surface: the board/prop
+  is drawn (or rotated in the design plane) square to frame, text flat and
+  upright, camera scale settling at Close-up/Macro centred on it, held
+  ~1.5–2 s. The push-in travels from the story staging angle to frontal;
+  characters step to the frame edge (B2's Macro bukti keeps the character
+  small behind ONLY when the prop carries no readable text), Dutch roll and
+  perspective skew are OFF for that beat, and the next beat returns to the
+  story angle. A 3/4-skewed diagram/label FAILS the still check even when
+  the words are technically legible.
 
 ### B2 camera grammar — dose the movement by space (2026-12-13 analysis)
 

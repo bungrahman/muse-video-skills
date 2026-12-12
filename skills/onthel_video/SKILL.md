@@ -75,6 +75,7 @@ Applies in full to this 3D pipeline, checked on pre-render stills and at QC:
 
 - Hook in first 1–3 s, paid off at the end; no "halo guys" intro.
 - Object focus rule: a named/important object (bike part, sign, phone, finish line) gets a dedicated zoom beat ending in close-up, legible, held ~1.5–2 s, marked `ZOOM OBJEK:` in the scene table.
+- FRONTAL EXPLANATION ZOOM RULE (the creator, 2026-12-13: "angle kameranya loh"): when the ZOOM OBJEK target is readable explanation material — a sign/board, route map, price/spec label, phone screen, diagram panel — the zoom must END FRONT-ON: camera square/perpendicular to that surface, eye-level with its centre, text flat and upright, held ~1.5–2 s. The camera travels/rotates from the follow/garage staging angle to frontal during the zoom; rider/bike sit at the frame edge for that beat, then the next beat returns to the ride angle. A 3/4 perspective view of explanation text FAILS the still check even when the words are technically legible.
 - Golden ratio / phi composition for every shot; verify with phi-grid overlay on pre-render stills.
 - Collision rule: riders, bikes and characters never clip through solid objects; paths curve around props with clearance; stills at passing moments prove it.
 - Kinetic per-word sticker captions: bold, thick dark outline, backing shape behind the active word, words pop in with a small spring bounce, highlight moves word by word, max 2 lines, text exactly matches speech.

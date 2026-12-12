@@ -73,6 +73,7 @@ Applies to the generated mascot clip and the composite, checked on the clip's fr
 ## Build the edit
 
 - Stack the content footage in the top panel and the animated mascot clip in the presenter panel with `ffmpeg`, matching the source layout the user approved, and keep the output at the source resolution unless the user asks otherwise.
+- FRONTAL EXPLANATION ZOOM RULE (the creator, 2026-12-13: "angle kameranya loh"): when a segment's explanation material in the content footage/panel is readable text — diagram, chart, screenshot/UI, labelled board — present it FRONT-ON and flat: choose the source range/crop (or a punch-in crop) where that surface is square to frame, text upright and legible, held ~1.5–2 s, with the mascot presenter panel never covering the text. Source footage cannot be re-angled, so never fake frontality with a perspective warp that distorts the text: if every presenter-free range shows the material skewed 3/4, pick the least-skewed legible range or substitute footage and flag it honestly in delivery — a skewed-but-legible explanation panel is a named compromise, never silently passed as frontal.
 
 - Choose the content footage for each segment from ranges that are free of the original presenter. When a segment's matching source range contains the presenter, substitute other content footage from the same video instead and note the substitution in the delivery.
 
