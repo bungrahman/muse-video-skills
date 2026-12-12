@@ -1,6 +1,6 @@
 # Stickman Video (/stickman)
 
-## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+## GATE SYSTEM — semua skill pakai Gate (the creator's order, 2026-12-09: "semua skill harus ada Gate nya")
 
 SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
 - Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
@@ -20,10 +20,26 @@ route only. Everything below is rewritten for the creator's stack, language and 
 it is NOT a copy of the upstream skill (which has 18 styles and 70 reference
 files). Source: https://github.com/kaomei/stickman-video-director
 
+**B2 · Kartu di Dunia (added 2026-12-13 at the creator's order):** a second visual mode
+inside this same skill, adapted from Muse's frame-by-frame analysis of two
+Ricks Clips Shorts ("Why Perfect Railroads Don't Work" and "The Pink Prison
+Cell Experiment"; notes in the analysis notes kept with the project). B2 keeps
+OUR locked cast, rig, gates and Code Engine route, and borrows only the
+*principles*: flat filled card characters in a coloured layered world,
+never-still camera dosing by space, 1–3-word bold captions, prop-as-evidence,
+and the "laughed at → proven right" story formula. It must NEVER copy that
+channel's characters, poses, sets or scripts — identity stays Habibi/Adit
+with their locked markers.
+
 ## Command and scope
 
 - Start this workflow when the user sends `/stickman` followed by a video
   title/topic, or says "bikin video stickman" plus a title.
+- Two visual modes, chosen at Gate 1 (item 8): **B1 Kertas** (default, Minimal
+  Line Art on paper) and **B2 Kartu di Dunia** (filled card characters in a
+  coloured layered world, Ricks-Clips-principle adaptation). Everything else —
+  gates, cast, voices, QC — is shared. When the creator says "/stickman gaya Ricks",
+  "/stickman B2" or "kartu di dunia", preselect 8B in the checklist.
 - This is a 2D hand-drawn stickman explainer/story pipeline. It is NOT `/motion`
   (Remotion motion-graphics with Maskot Jangkar presenter and its 5 SOP gates),
   NOT `/roblox` / `/onthel` (3D), and NOT `/gantipresenter`.
@@ -31,7 +47,7 @@ files). Source: https://github.com/kaomei/stickman-video-director
   animated programmatically, rendered locally. NEVER the Model Engine route —
   no Google Flow, no video-generation credits, no reroll gambling.
 - Flow is light like `/roblox`: two-step coded intake, scene table, a 20-second
-  preview gate for longer videos, build, QC, deliver — now formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order); it does not copy /motion's SOP gates.
+  preview gate for longer videos, build, QC, deliver — now formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at the creator's order); it does not copy /motion's SOP gates.
 - Originality (hard rule): every drawing is original code. Do NOT copy the
   upstream "Ryan V4" character, its script, poses or props; do NOT imitate a
   named channel's exact look; never redistribute Apple fonts (Chalkboard etc.) —
@@ -63,6 +79,47 @@ files). Source: https://github.com/kaomei/stickman-video-director
 - **Text in scene:** large, short hand-lettered scene text is the visual focal
   point, with selective bold / colour / underline. Captions are separate and
   quieter (see Caption rules).
+
+## Art direction B2 — Kartu di Dunia (adapted 2026-12-13, locked principles)
+
+B2 replaces ONLY the surface: paper and ink-line figures become filled cards
+in a coloured world. Cast identity, expressions, acting rules and prop
+contact below still apply in full.
+
+- **Card characters:** same locked rig proportions and identity markers
+  (Habibi's backwards green cap, Adit's rosy cheeks, Pak Kades' peci +
+  moustache), but the torso is a flat colour fill with a thicker dark outline
+  (about 2× the B1 pen weight at design width), head stays near-white, limbs
+  stay noodle lines. Clothing detail is flat shapes only (shirt colour,
+  pocket, buttons as dots) — no gradients on the character, no blush/eye
+  highlights beyond Adit's locked cheeks. Face = expression swap per beat,
+  exactly as B1. Character scale may be deliberately inconsistent between
+  shots (huge head in reaction close-up, tiny figure in a scale wide) — that
+  inconsistency is a gag, but identity markers never change.
+- **Layered coloured world (drawn, not 3D):** every location is built from
+  at least three drawn layers — background (sky/wall gradient + distant
+  shapes), midground set (floor plane with perspective, furniture/props with
+  flat-shaded sides), foreground silhouettes low in frame. One dominant
+  colour pair per video (e.g. warm orange world vs blue sky) plus ONE loud
+  accent colour that IS the topic (the pink cell, the glowing rail). Light
+  is drawn: a named sun/lamp direction, cast shadows under figures and
+  props, a warm/cool tint wash on whatever stands in the light pool, and
+  window-light shafts indoors. Faces pick up the room tint in coloured
+  interiors. No paper, no grid, no ink outline on the world itself.
+- **Data-viz by colour ramp:** a changing quantity (heat, pressure, anger,
+  time) is shown as a colour ramp ON the prop itself (cool → hot), never as
+  a chart, unless the narration is literally about a chart.
+- **Prop as evidence:** the science is shown with a physical prop that
+  changes state on camera (calendar page flips, coin stops fitting, liquid
+  level rises, stopwatch enters frame). A B2 scene table must name the
+  evidence prop per explanation beat; explaining with scene text alone fails.
+- **Effects are drawn 2D:** anger steam, floor cracks, giant wall shadow,
+  face colour gag (face fills with the emotion colour), speed lines. Drawn
+  effects sit ON the world; never fake a 3D simulation.
+- **Text in scene:** B2 has NO hand-lettered scene text (that is B1's
+  signature). Information lives in props, signs and labels inside the world
+  (a recipe card on the wall, a calendar, a shop sign), drawn as part of
+  the set.
 
 ## Character acting (the part that makes or breaks B1)
 
@@ -101,8 +158,10 @@ JUDUL: <judul dari command>
 6) ENGAGEMENT — 6A Komentar pertanyaan spesifik  6B Kata kunci + pilih nomor  6C Pilih jalan cerita A/B
    6D Tebak lanjutan / Part 2  6E Save & share  6F Follow
 7) PEMERAN — 7A Lead solo  7B Lead + 1 tokoh pendamping  7C Ansambel 3 tokoh  7D Custom
+8) GAYA VISUAL — 8A B1 Kertas (line art di kertas, default)  8B B2 Kartu di Dunia
+   (tokoh kartu berwarna di dunia berlayer, caption bold 1–3 kata, kamera tidak diam)
 MUSIK LATAR: wajib ada, tipis di bawah narasi, CC0 atau sintesis saja
-PILIHAN MUSE untuk judul ini: <kode-kode, mis. 1B 2A 3A 4A 5A 6A 7B>
+PILIHAN MUSE untuk judul ini: <kode-kode, mis. 1B 2A 3A 4A 5A 6A 7B 8A>
 ```
 
 ## Duration standard (platform rule, the creator 2026-12-07: "terapkan di roblox dan stickman")
@@ -150,6 +209,15 @@ PILIHAN MUSE untuk judul ini: <kode-kode, mis. 1B 2A 3A 4A 5A 6A 7B>
   line; no "halo guys" intro. For Mitos vs Sains (1B) use the pattern already
   agreed with the creator: Hook "Benarkah?" → Kepercayaan masyarakat → Tokoh skeptis
   → Eksperimen/tanda → Penjelasan sains → Penutup melingkar.
+- **B2 story formula — "diketawain → terbukti benar" (from the 2026-12-13
+  analysis):** for 1B/1E topics in B2, default to six beats: (1) weird action
+  in the first 3 s, shown not told; (2) someone laughs / objects; (3) a
+  measured test with the evidence prop (a number the viewer can hold: 15
+  minutes, every 39 feet, one coin); (4) the result spreads or escalates —
+  this is where the one big pull-back reveal lives; (5) the payoff lands on
+  the skeptic; (6) twist closing line that reopens the question (too much
+  of the good thing reverses it). One narrator voice (4A) is the B2 default;
+  characters do not need dialog to carry it.
 
 ## Camera system 2D (added 2026-12-07 — the creator's correction on the Pos Ronda test v1: "yang kurang adalah angle kamera")
 
@@ -199,6 +267,44 @@ toward a focal (phi) point, with easing — never a whole-video single framing.
   A knock that is far in picture but loud/dry in audio (or the reverse) is a
   QC fail.
 
+### B2 camera grammar — dose the movement by space (2026-12-13 analysis)
+
+The two analysed videos prove the dose rule: exterior = camera flies almost
+constantly; interior = short push/pan + deliberate still holds + ONE big
+pull-back. B2 scene tables name the move per beat from this list:
+
+- **Push-in konstan:** every dialog/reaction shot dollies in slowly (scale
+  toward the focal point); accelerate on the punch word. A B2 reaction shot
+  with zero camera movement fails unless it is a named still-hold (below).
+- **Still-hold (interior only):** 1–3 s of near-zero movement for calm,
+  silence or dread inside a room — the contrast is the effect. Maximum two
+  per video, named in the scene table, never outdoors.
+- **Pull-back reveal (once per video):** start close on the character/prop,
+  scale out through the layers until the location or the spread of the
+  result reads (room → street → map). This is the B2 scale gag; spending it
+  twice dilutes it.
+- **Tracking rendah:** pan-follow at prop height along a leading line
+  (track, road, counter edge) with foreground layer fastest — POV travel
+  without a vehicle.
+- **Orbit palsu:** background layers shift opposite directions + character
+  head-turn while the character stays centred; used when emotion rises.
+- **Wipe foreground:** a foreground silhouette (door frame, passing figure,
+  wall edge) sweeps the frame to hide a location change; dissolve with the
+  character's face ghosted over the next scene is the interior alternative.
+  Hard cuts are the last resort in B2.
+- **Dutch roll halus:** rotate the whole composition 2–4° on unstable or
+  comic beats; horizon returns level for the payoff.
+- **Macro bukti:** evidence prop fills the lower third, character small
+  behind it; camera at prop height, slight push. Every measured-test beat
+  gets one macro.
+- **Angle defaults:** low-angle hero (camera below eye-line, head in the top
+  third) for the character who is winning/angry; high-angle wide with the
+  character deliberately tiny for scale; symmetrical frontal "stage" framing
+  for interiors; one-point perspective background for travel/threat beats.
+  Lens feel stays wide (≈24–35 mm equiv) even in close-up — distortion is
+  comedy, not an error. Framing changes every ±2–4 s; never two same
+  framings in a row (shared rule above).
+
 ## ASSET GATE — no "sudah render, ternyata tidak ada X" (the creator, 2026-12-08: "Catet di semua SKILL")
 
 Hard rule, applies before EVERY production in this skill. The render is the LAST step, never the place where a missing asset is discovered ("udah render eh ternyata gag ada X" is a process failure, not bad luck).
@@ -247,6 +353,11 @@ The 3D original's three points, translated to B1 line art — checked at preview
   rule) — the paper background is the background.
 - Text on screen always matches what is spoken; check the actual font covers
   every glyph used (Indonesian + any foreign words) before encoding.
+- **B2 captions replace the above:** 1–3 words at a time, bold sans-serif,
+  white fill with thick dark outline, centred at about 75–80% of frame
+  height, changing per spoken phrase. No panel, no hand font, no scene text.
+  The caption must survive mute viewing — if the story needs a longer
+  sentence on screen, the narration line is too long; shorten the line.
 
 ## Sound
 
@@ -310,7 +421,13 @@ Companion skill `hidup_video` (`/hidup`) applies in full to every /stickman prod
    balance, AND the camera system: no two same framings in a row, climax in
    Close-up/POV (never the same Wide as the opening), expressions readable at
    their shot size, no >40% dead frame, seated poses segment-correct, audio
-   distance matching picture distance. Stills per beat support this check; stills alone never replace
+   distance matching picture distance. **B2 additions:** card fills and thick
+   outlines consistent, world has ≥3 layers + named light + cast shadows, one
+   loud accent colour, evidence prop changes state on camera, camera dose
+   matches the space (exterior moving / interior push+hold), exactly one
+   pull-back reveal, captions 1–3 words bold at 75–80% height, no hand-lettered
+   scene text, and no copied character/pose/set from the analysed channel.
+   Stills per beat support this check; stills alone never replace
    watching. Report failures honestly — never claim a pass not actually seen.
 3. **User approval:** only the user accepts the film. A technical pass or a
    creative pass is not user approval, and user silence is not approval.

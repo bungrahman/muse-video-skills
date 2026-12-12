@@ -19,7 +19,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | Perintah | Format video |
 |---|---|
 | `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci |
-| `/stickman` | Video stickman garis minimal yang digambar murni dengan kode (Canvas 2D), lengkap dengan sistem kamera 2D |
+| `/stickman` | Video stickman yang digambar murni dengan kode (Canvas 2D), dua mode: B1 garis minimal di kertas, B2 tokoh kartu berwarna di dunia berlayer |
 | `/motion` | Video motion graphics penjelasan (Remotion): tipografi kinetik, vektor SVG orisinal, presenter maskot terkunci, 5 gerbang persetujuan |
 | `/onthel` | Video 3D gaya sepeda onthel: kampung kecil Indonesia, pengendara low-poly berproporsi manusia, sepeda klasik detail |
 | `/hidup` | Lapisan "dunia hidup" (overlay) untuk skill lain: tokoh bernapas/berkedip, dunia bergerak sendiri, suara hidup, properti yang ingat keadaannya |
@@ -101,11 +101,11 @@ Kamu:  gas
 Muse: (mengirim tabel scene untuk persetujuan)
 ```
 
-### 3.2 `/stickman` — video stickman garis minimal
+### 3.2 `/stickman` — video stickman dua mode (B1 kertas / B2 kartu di dunia)
 
 **Sintaks:** `/stickman <judul atau topik>`
 
-**Alurnya:** sama seperti `/roblox` (checklist dua langkah), tapi gambarnya 2D: stickman digambar dengan kode di atas "kertas", dengan sistem kamera 2D (wide / medium / close-up / macro). Cocok untuk cerita dan penjelasan yang ringan dan cepat diproduksi. Untuk video panjang ada gerbang pratinjau singkat sebelum render penuh.
+**Alurnya:** sama seperti `/roblox` (checklist dua langkah), tapi gambarnya 2D dan digambar murni dengan kode. Di checklist ada pilihan gaya visual: **8A B1 Kertas** (stickman garis minimal di atas "kertas", teks adegan tulisan tangan) atau **8B B2 Kartu di Dunia** (tokoh kartu berwarna di dunia berwarna berlayer, caption bold 1–3 kata, kamera tidak pernah diam — dosis geraknya menyesuaikan ruang: eksterior bergerak terus, interior push-in pendek + hold sunyi + satu pull-back reveal). Keduanya memakai sistem kamera 2D yang sama (wide / medium / close-up / macro). Cocok untuk cerita dan penjelasan yang ringan dan cepat diproduksi. Untuk video panjang ada gerbang pratinjau singkat sebelum render penuh.
 
 **Contoh percakapan:**
 

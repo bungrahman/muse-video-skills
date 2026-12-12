@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/70ec8414-d6bb-4667-a39b-19ef3327014d
 | Command | Skill folder | What it makes |
 |---|---|---|
 | `/roblox` | `skills/roblox_video/` | Roblox-style 3D vertical videos (Three.js): first-person POV narration + voiced dialog, locked blocky cast, 8 themes |
-| `/stickman` | `skills/stickman_video/` | Minimal line-art stickman videos drawn entirely with code (Canvas 2D), with a 2D camera system |
+| `/stickman` | `skills/stickman_video/` | Stickman videos drawn entirely with code (Canvas 2D) in two modes: B1 minimal line art on paper, or B2 filled card characters in a coloured layered world with bold 1–3-word captions and a never-still camera |
 | `/motion` | `skills/motion_graphics_video/` | Motion-graphics explainers in Remotion: kinetic typography, original SVG vectors, a locked mascot presenter, five approval gates |
 | `/onthel` | `skills/onthel_video/` | Onthel-style 3D videos: Indonesian small-town world, human-proportioned low-poly riders on detailed classic bicycles |
 | `/hidup` | `skills/hidup_video/` | "Living World" overlay for any of the other skills: breathing/blinking characters, a world that moves on its own, living sound, prop-state continuity |
