@@ -1,5 +1,5 @@
 name: "motion_graphics_video"
 title: "Motion Graphics Video (/motion)"
-description: "Create a motion-graphics explainer video in Remotion with kinetic typography, the Jangkar mascot presenter, voice-over and word-by-word sticker subtitles, under the locked MOTION LOOP + HERO LOWPOLY standard: seamless loop (circular script, first-frame highlight poster the last frame returns to, periodic music), flat poster background, and a dense rich low-poly 3D hero object per scene. Started by the /motion command plus a video title."
+description: "Create a motion-graphics explainer video in Remotion with kinetic typography, the Jangkar mascot presenter, voice-over and word-by-word sticker subtitles, under the locked MOTION LOOP + HERO LOWPOLY standard: seamless loop (circular script, first-frame highlight poster the last frame returns to, periodic music), flat Kertas Grid stage, and a dense rich true-3D isometric hero object per scene (built geometry, not an AI-generated image; no card wrapping it, soft ground shadow, floating label chips, free periodic hero animation — blob/rotate/float — and the hero must fit whole with a safe margin in every frame, never cropped). Started by the /motion command plus a video title."
 category: "Work and knowledge"
 include_in_prompt: true
