@@ -284,6 +284,18 @@ Approved by the creator after a 15-second seamless-loop test and a 5-second exam
 5. **Transition exception:** videos already produced and queued/scheduled under the previous standard are NOT remade; this standard applies from the next /motion production onward.
 
 
+
+## SCULTA OBJECT FACTORY — how the hero object is built (the creator, 2026-12-19, after the scale hero test passed)
+
+The true-3D isometric hero object in the MOTION LOOP + HERO LOWPOLY standard above is built with **Sculta**: Sculta-Pipe script → evaluate → watertight GLB, loaded into Three.js as the Kertas Grid stage + isometric camera + periodic animation + floating label chips. Every other hero rule stays exactly as locked (dense and rich, no card wrapper, never cropped, free periodic animation, not an AI-generated image) — only the way the object is built changes, not its form or rules.
+
+- **Sculta's role:** Sculta (open-source, CLI/npm `sculta-3d`, declarative Sculta-Pipe language) is the **object factory** — it replaces Blender's role of *building* 3D objects: write a `.sculta` script, evaluate, export a **GLB**. It is NOT a rigging/animation/scene-render tool; camera, lighting, animation and rendering stay in Three.js.
+- **Receipt check is mandatory:** every evaluation returns a watertight receipt per part (WT=ok + volume + bbox) — non-watertight parts are fixed before the GLB is used, never passed along silently. `--critique` is a helper lint (floating shells, unintended intersections), judged case by case.
+- **Named parts:** objects are built as named parts (not one merged mesh) so moving pieces can be animated in Three.js; pivots for rotating/swinging parts are wrapped manually from their bbox in Three.js.
+- **Licence:** Sculta is GPL — used as a separate tool (CLI/npm), never embedded into a closed product.
+- **Honest fallback:** if Sculta fails or does not fit a particular shape, build manually in Three.js as before and report the compromise honestly at the gate/QC — never force a poor Sculta result just to use the new tool.
+- **Test evidence (2026-12-19):** a 52-named-part golden scale from a 61-line script, final GLB about 5 minutes from the first command, mesh evaluation under 1 second per iteration, 52/52 watertight, materials+emissive carried in the GLB. The ASSET-CHECKLIST records the `.sculta` script + GLB file per scene (present = GLB exists + still verified).
+
 ## Anti Slop & Kebijakan Platform
 
 Aturan bersama semua skill video dalam suite ini. Berlaku di setiap produksi, termasuk slate/seri full-auto, dan dicek di QC internal sebelum video dikirim/diposting. Bila ragu ada pelanggaran: perbaiki dulu atau laporkan — jangan kirim yang melanggar.

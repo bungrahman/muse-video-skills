@@ -40,6 +40,19 @@ Proven by a 5-second rich-set test (village warung → rice-field arc shot, the 
 - **Living world (/hidup) is part of the set, not decoration:** chickens pecking/scattering, cat, idle villagers/warung keeper/customers, waving child, birds, falling leaves, laundry flutter, warung smoke, sawah water shimmer — at least 2 ambient motions per route segment, checked on stills/video QC.
 - **Render cost warning (measured):** rich sets rendered ±3.7 s/frame in the test (156 frames ≈ 570 s); a 60 s video at this density ≈ 1.8 h render alone. Before any long production, optimize (smaller shadow map, aggressive instancing for foliage/houses/poles, reuse proven builders) and give a conservative render estimate at Gate 4.
 
+
+## SCULTA OBJECT FACTORY — how the bicycle + town kit are built (the creator, 2026-12-19, after the bicycle + town-set test passed)
+
+The onthel bicycle and the small-town kit are built with **Sculta**: Sculta-Pipe script → evaluate → watertight GLB, loaded into Three.js. Rider, pedal-leg sync rig, camera, and lighting stay in Three.js. The SET KAYA PENUH standard stays exactly as locked — Sculta only replaces how the geometry is built.
+
+- **Sculta's role:** Sculta (open-source, CLI/npm `sculta-3d`, declarative Sculta-Pipe language) is the **object factory** — it replaces Blender's role of *building* 3D objects: write a `.sculta` script, evaluate, export a **GLB**. It is NOT a rigging/animation/scene-render tool; camera, lighting, animation and rendering stay in Three.js.
+- **Receipt check is mandatory:** every evaluation returns a watertight receipt per part (WT=ok + volume + bbox) — non-watertight parts are fixed before the GLB is used, never passed along silently. `--critique` is a helper lint (floating shells, unintended intersections), judged case by case.
+- **Named parts:** objects are built as named parts (not one merged mesh) so moving pieces can be animated in Three.js; pivots for rotating/swinging parts are wrapped manually from their bbox in Three.js.
+- **Licence:** Sculta is GPL — used as a separate tool (CLI/npm), never embedded into a closed product.
+- **Honest fallback:** if Sculta fails or does not fit a particular shape, build manually in Three.js as before and report the compromise honestly at the gate/QC — never force a poor Sculta result just to use the new tool.
+- **THREE.JS TEXTURE/GRAIN IS MANDATORY:** Sculta has no UV/textures (flat materials), so Sculta geometry alone does NOT satisfy SET KAYA PENUH. Large surfaces (road, walls, roofs, ground) must receive procedural texture/grain + bump/roughness variation in Three.js as per the standard above; a Sculta set that reads flat-colour is a QC FAIL, same as a flat manual set.
+- **Test evidence (2026-12-19):** a 55-part bicycle (curved frame, cross-laced spoked wheels at 48 spokes per wheel, leather saddle, basket) + an 85-part town set, all watertight, evaluations about 1–3 seconds; `tube()` curves and spokes passed after offsetting to the hub flange. The ASSET-CHECKLIST records the `.sculta` script + GLB file for bicycle/kit (present = GLB exists + still verified).
+
 ## Signature game elements to use as story props
 
 Energy/stamina system (rider tires, cruises to recover), getting off the bike and walking, running/jumping/wheelie, emotes, in-game phone (missions, teleport to drag start, music, redeem codes), Photo Mode moments, and **drag races 100–400 m** at several locations. Use only what the chosen story needs.

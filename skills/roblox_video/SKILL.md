@@ -188,6 +188,19 @@ Proven reference: `examples/roblox-padat-pos-ronda.mp4` (5.25 s, night-watch pos
 - **PERFORMANCE DISCIPLINE (measured):** InstancedMesh for studs and repeated props, shared materials, at most ONE shadow-casting light, no alpha-foliage or heavy transparent stacks. Measured render: **1.21 s/frame** at 720x1280 (vs 0.65–0.8 sparse, 3.8 rich-textured) — roughly 1.5–1.9x the old sparse cost, so estimate render time before any long production and state it at Gate 4. Build location kits ONCE (village street, night-watch post, small shop, empty house) and reuse/rearrange/recolour them across titles; per-title set building from zero is what makes this standard unaffordable on a daily slate.
 - **QC:** Gate 3 storyboard stills and Gate 5 final-MP4 frames must prove, at a glance: reads as Roblox (blocky/plastic/studs) AND the set is dense in all three layers. Either half missing fails — sparse-but-Roblox and rich-but-not-Roblox are both rejects.
 
+
+## SCULTA OBJECT FACTORY — how Padat set kits + props are built (the creator, 2026-12-19, after the night-watch-post kit test passed)
+
+ROBLOX PADAT set kits and props are built with **Sculta**: Sculta-Pipe script → evaluate → watertight GLB, loaded into Three.js. The Padat standard stays exactly as locked (blocky plastic with studs, varied flat colours, three dense layers, zero realistic textures) — Sculta only replaces how the geometry is built. Characters, rigs, and GERAKAN TOKOH SESUAI NARASI stay on the existing pipeline, untouched by Sculta.
+
+- **Sculta's role:** Sculta (open-source, CLI/npm `sculta-3d`, declarative Sculta-Pipe language) is the **object factory** — it replaces Blender's role of *building* 3D objects: write a `.sculta` script, evaluate, export a **GLB**. It is NOT a rigging/animation/scene-render tool; camera, lighting, animation and rendering stay in Three.js.
+- **Receipt check is mandatory:** every evaluation returns a watertight receipt per part (WT=ok + volume + bbox) — non-watertight parts are fixed before the GLB is used, never passed along silently. `--critique` is a helper lint (floating shells, unintended intersections), judged case by case.
+- **Named parts:** objects are built as named parts (not one merged mesh) so moving pieces can be animated in Three.js; pivots for rotating/swinging parts are wrapped manually from their bbox in Three.js.
+- **Licence:** Sculta is GPL — used as a separate tool (CLI/npm), never embedded into a closed product.
+- **Honest fallback:** if Sculta fails or does not fit a particular shape, build manually in Three.js as before and report the compromise honestly at the gate/QC — never force a poor Sculta result just to use the new tool.
+- **RENDER TECHNICAL REQUIREMENT (mandatory):** Sculta studs are real geometry and a kit can reach 98 parts = 98 draw calls; the test render measured heavier than a manual kit. Therefore **mass studs and repeated props stay InstancedMesh in Three.js** (Sculta studs are replaced/instanced on load) and **static parts are merged as needed** (merge per material) so the daily slate's render cost does not rise above the measured Padat standard. A Sculta kit that makes rendering far heavier with no visual reason has not passed yet — optimise before production.
+- **Test evidence (2026-12-19):** a 98-named-part night-watch-post kit, 156-line script, first evaluation 98/98 watertight in about 1 second, GLB in about 3 minutes; the Padat look achieved. The ASSET-CHECKLIST records the `.sculta` script + GLB file per kit/prop (present = GLB exists + still verified), and kits are saved back into the asset library as with the enrichment rule above.
+
 ## Music and sound rules (user feedback 2026-12-06: the horror test was great but lacked theme-matched background music)
 
 - A background music / ambience layer matched to the theme is MANDATORY in every /roblox video — never ship narration-only again. The horror test only had a wind bed + sting and the user flagged the missing music.

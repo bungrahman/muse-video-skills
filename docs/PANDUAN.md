@@ -18,10 +18,10 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 
 | Perintah | Format video |
 |---|---|
-| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci, standar set padat ROBLOX PADAT (plastik blocky ber-studs, tiga lapis kedalaman — tekstur realistis adalah gagal QC), standar sinematografi SINEMATOGRAFI REVISI (kamera POV push-in, subjek utama pahlawan frame, reaksi badan wajib, cahaya berubah mengikuti emosi, tempo shot memendek), standar gerakan tokoh GERAKAN TOKOH SESUAI NARASI (gerakan per beat dimulai pada kata pemicu narasi, rig jalan real, sliding/gerakan generik gagal QC, cek gerakan antar-frame) |
+| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci, standar set padat ROBLOX PADAT (plastik blocky ber-studs, tiga lapis kedalaman — tekstur realistis adalah gagal QC), standar sinematografi SINEMATOGRAFI REVISI (kamera POV push-in, subjek utama pahlawan frame, reaksi badan wajib, cahaya berubah mengikuti emosi, tempo shot memendek), standar gerakan tokoh GERAKAN TOKOH SESUAI NARASI (gerakan per beat dimulai pada kata pemicu narasi, rig jalan real, sliding/gerakan generik gagal QC, cek gerakan antar-frame); kit set/properti Padat dibangun pakai Sculta (pabrik objek deklaratif, GLB watertight; studs massal tetap InstancedMesh) |
 | `/stickman` | Video stickman yang digambar murni dengan kode (Canvas 2D), dua mode: B1 garis minimal di kertas, B2 tokoh kartu berwarna di dunia berlayer |
-| `/motion` | Video motion graphics penjelasan (Remotion): tipografi kinetik, presenter maskot terkunci, 5 gerbang persetujuan, standar terkunci MOTION LOOP + HERO LOWPOLY (loop mulus + hero object 3D isometric padat kaya per adegan, tanpa card, tidak boleh terpotong) |
-| `/onthel` | Video 3D gaya sepeda onthel: kampung kecil Indonesia, pengendara low-poly berproporsi manusia, sepeda klasik detail |
+| `/motion` | Video motion graphics penjelasan (Remotion): tipografi kinetik, presenter maskot terkunci, 5 gerbang persetujuan, standar terkunci MOTION LOOP + HERO LOWPOLY (loop mulus + hero object 3D isometric padat kaya per adegan, tanpa card, tidak boleh terpotong); hero object dibangun pakai Sculta (Sculta-Pipe → GLB watertight, Three.js panggung/kamera/animasi) |
+| `/onthel` | Video 3D gaya sepeda onthel: kampung kecil Indonesia, pengendara low-poly berproporsi manusia, sepeda klasik detail; sepeda + kit kota dibangun pakai Sculta (GLB watertight) + tekstur/grain prosedural Three.js wajib |
 | `/hidup` | Lapisan "dunia hidup" (overlay) untuk skill lain: tokoh bernapas/berkedip, dunia bergerak sendiri, suara hidup, properti yang ingat keadaannya |
 | `/gantipresenter` | Mengedit video yang kamu unggah: presenter aslinya diganti maskot animasi 3D, plus dubbing Indonesia dan subtitle bakar |
 | `/color-pencil` | Video gaya gambar pensil warna di kertas: goresan bergetar, arsir, animasi line-boil — semuanya digambar dengan kode |
@@ -99,6 +99,8 @@ Yang perlu kamu siapkan: judul/topik, pilihan pada checklist, dan persetujuan di
 
 **Standar gerakan tokohnya terkunci GERAKAN TOKOH SESUAI NARASI:** bukan cuma kamera yang bergerak — tokoh di dalamnya wajib melakukan apa yang narasinya bilang, dimulai tepat pada kata pemicunya (narasi "mundur" = tokoh mundur pada kata itu; "menoleh" = kepala dan badan menoleh; "tangan gemetar membuka pintu" = tangan gemetar menyentuh gagang). Rig gerakannya wajib real: siklus jalan ayunan kaki–lengan berlawanan, bob badan, kesan berat, akselerasi–deselerasi, reaksi mengalir berurutan — bergeser tanpa langkah (sliding), lengan kaku, atau gerakan generik yang tidak nyambung narasi adalah gagal QC. Tabel scene wajib kolom "Gerakan Tokoh + Kata Pemicu" per beat, dan QC memeriksa gerakan antar-frame dari MP4 final, bukan frame diam saja — frame diam yang benar tidak meloloskan gerakan yang salah.
 
+**Pabrik objeknya Sculta (terkunci 2026-12-19):** kit set dan properti Padat dibangun pakai **Sculta**, mesin modeling 3D open-source untuk AI agent — skrip deklaratif Sculta-Pipe dievaluasi jadi GLB yang terverifikasi watertight per part, lalu dimuat Three.js. Sculta menggantikan peran Blender *membangun* objek; tokoh, rig, gerakan, kamera, dan render tetap pipeline Three.js. Syarat teknisnya: studs massal tetap InstancedMesh dan part statis digabung seperlunya, supaya render tidak lebih berat dari standar Padat. Lisensinya GPL, dipakai sebagai tool terpisah; bila bentuk tertentu gagal di Sculta, fallback bangun manual di Three.js dan komprominya dilaporkan jujur.
+
 **Contoh percakapan:**
 
 ```
@@ -147,6 +149,8 @@ Di setiap gerbang kamu bisa menjawab setuju, minta revisi, atau minta dibuat ula
 **Contoh percakapan:**
 
 ```
+**Pabrik objeknya Sculta (terkunci 2026-12-19):** hero object 3D isometric di atas dibangun pakai **Sculta** — skrip deklaratif Sculta-Pipe dievaluasi jadi GLB watertight (part bernama, material ikut terbawa), lalu Three.js menjadi panggung Kertas Grid, kamera isometric, animasi periodik, dan chip label melayangnya. Aturan hero tidak berubah (padat kaya, tanpa card, tidak boleh terpotong, bukan image generated); yang berubah hanya cara objeknya dibangun. Sculta berlisensi GPL dan dipakai sebagai tool terpisah, bukan untuk rig/animasi/render scene; fallback manual Three.js bila bentuk tertentu gagal, dengan kompromi dilaporkan jujur.
+
 Kamu:  /motion Cara Kerja VPN
 Muse: (checklist: format, genre, durasi, palet, gaya visual)
 Kamu:  (menjawab pilihan)
@@ -161,6 +165,8 @@ Muse: GATE 2 — CHARACTER: ...
 **Sintaks:** `/onthel <judul atau topik>`
 
 **Alurnya:** meniru pola `/roblox` (checklist berkode, lalu tabel scene + gambar storyboard di gerbangnya masing-masing — total 5 gerbang persetujuan), tapi dunia dan tokohnya berbeda total: kampung kecil Indonesia, pengendara berproporsi manusia, dan sepeda onthel klasik yang detail (roda berjari-jari berputar, pedal dan kaki sinkron). Standar lingkungannya terkunci **SET KAYA PENUH**: hanya pengendara dan sepeda yang stylized, sedangkan set wajib kaya detail, bertekstur, dan berlapis kedalaman (warung ber-spanduk terbaca, rumah genteng, jemuran, tiang listrik berkabel, kelapa detail, sawah berpetak dengan rumpun padi beneran) — permukaan flat, tanaman kerucut, rumah kotak, dan langit polos adalah gagal QC. Cocok untuk cerita keseharian, nostalgia, dan keliling kampung.
+
+**Pabrik objeknya Sculta (terkunci 2026-12-19):** sepeda onthel dan kit kota dibangun pakai **Sculta** — skrip deklaratif Sculta-Pipe dievaluasi jadi GLB watertight (rangka melengkung dan roda jari-jari cross-laced lolos tes), lalu dimuat Three.js. Karena Sculta tidak punya UV/tekstur, **tekstur/grain prosedural di Three.js wajib** pada permukaan besar agar SET KAYA PENUH tetap lolos; set flat-color tetap gagal QC. Rider, rig pedal-kaki, kamera, dan cahaya tetap Three.js. Sculta berlisensi GPL, dipakai sebagai tool terpisah; fallback manual bila bentuk tertentu gagal.
 
 **Contoh percakapan:**
 
