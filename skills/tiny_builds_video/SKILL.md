@@ -136,3 +136,15 @@ kelengkapan proses dan durasi. Konsekuensi kuota diterima: 1 episode =
 8 generate video (+1 per regenerasi segmen), jadi rencanakan produksi
 maksimal satu episode full build per minggu per akun dan sampaikan
 konsumsi kuota ini di awal sebelum produksi dimulai.
+
+### Catatan kuota generate (2026-12-21)
+
+Angka limit video dan biaya kuota per klip generate tidak dibuka
+sistem. Bukti lapangan: sekitar 12-13 klip digenerate dalam satu
+malam (prototype 2, jembatan 1-2 take, rumah danau mini 1, episode
+full build 8 segmen) lalu generate berikutnya ditolak
+`video_daily_budget_exhausted` (limit 7 hari). Kreator menjalankan uji
+ritme 2 segmen per hari pada episode villa Barelang mulai 2026-12-21
+pagi untuk mengukur pola pulihnya limit; hasil uji dicatat di sini
+setelah diketahui, dan rencana produksi berikutnya memakai angka
+nyata itu, bukan tebakan.
