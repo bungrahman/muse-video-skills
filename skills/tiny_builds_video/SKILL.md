@@ -127,3 +127,12 @@ bengkel, rumah pohon, stasiun mini, dapur tungku.
 Satu episode = satu bangunan utuh; jangan mengulang denah/material/
 payoff episode sebelumnya persis sama (risiko konten mass-produced
 di kebijakan monetisasi).
+
+## Standar kuota (dikunci kreator 2026-12-21)
+
+Standar episode adalah **8 segmen untuk semua bangunan tiny**, apa pun
+settingnya. Versi 6 segmen ditolak kreator karena mengurangi
+kelengkapan proses dan durasi. Konsekuensi kuota diterima: 1 episode =
+8 generate video (+1 per regenerasi segmen), jadi rencanakan produksi
+maksimal satu episode full build per minggu per akun dan sampaikan
+konsumsi kuota ini di awal sebelum produksi dimulai.
