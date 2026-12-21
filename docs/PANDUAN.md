@@ -1,6 +1,6 @@
 # Panduan Penggunaan — Muse Video Skills
 
-Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 11 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
+Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 13 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
 
 ---
 
@@ -14,7 +14,7 @@ Skill adalah **buku panduan kerja (playbook)** yang dimuat Muse saat dibutuhkan.
 
 Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, Muse mengerjakan video dengan caranya sendiri yang berubah-ubah. Dengan skill, setiap video mengikuti alur dan standar yang sama.
 
-### Sebelas skill di repo ini
+### Tiga belas skill di repo ini
 
 | Perintah | Format video |
 |---|---|
@@ -29,6 +29,8 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | `/asmr` | Klip ASMR fotorealistik gaya rekaman HP — hujan hanya satu kategori trigger, selain enam keluarga suara alam lain (ombak, sungai/air terjun, hutan pagi, api unggun, sawah/angin, malam desa), tapping/potong sabun, dan suara masak: adegan kampung dan alam Indonesia, tanpa teks, audio trigger natural tanpa musik, gerak kamera mengikuti makna judul |
 | `/mini-cooking` | Video miniature cooking fotorealistik — semua alat masak mini seukuran mainan, bahan-bahan ukuran asli di sebelahnya sebagai pembanding skala, bahan yang kebesaran masuk sebagai potongan kecil di sebelah bahan utuhnya, telur dipecah ke mangkuk normal lalu disendok, cairan lewat sendok kecil, langkah masak mengikuti urutan resep asli, masakan baru dihidangkan di wadahnya paling terakhir setelah matang |
 | `/tilt-shift` | Video efek tilt-shift miniature — kampung, kota, pasar, atau pelabuhan dari sudut tinggi dibuat terlihat seperti maket mainan: satu pita tajam tipis mengikuti subjek utama, blur bergradasi halus ke atas-bawah, saturasi naik seperti cat maket, push-in pelan, gambar perbandingan asli vs tilt-shift sebagai bukti QC; termasuk mode shift untuk koreksi perspektif arsitektur |
+| `/tinybuild` | Video miniature full-build construction ASMR — bangunan mini apa pun (rumah kampung, kabin gunung, mercusuar, toko roti, bengkel) dibangun dari lahan kosong sampai payoff berpenghuni dalam 60–80 detik, delapan segmen tahap-per-cut, isyarat skala tangan raksasa, kausalitas terlihat wajib (lampu menyala hanya setelah fixture terpasang, listrik tersambung, dan saklar ditekan), audio ASMR kontak natural tanpa musik/narasi |
+| `/diorama` | Video diorama 3D low-poly full-scene, render 100% lokal pakai kode (nol kuota generate AI): satu dunia mini utuh padat-kaya — bendungan, jembatan, gunung berapi, kota tua, pelabuhan, landmark Indonesia lain — dijelajahi kamera aerial pan/zoom mengikuti narasi edukasi, judul kinetik + subtitle stiker kata-per-kata gaya /motion, label pill fakta, tanpa watermark pojok; objek kotak-kotak polos gagal QC, fakta diverifikasi, lima gerbang |
 
 Skill-skill pembuat video berbagi pola yang sama: **checklist berkode → persetujuanmu → tabel scene → produksi → QC → paket posting**. Detail polanya ada di bagian 3.
 
@@ -293,7 +295,28 @@ Kamu:  gas
 Muse: (Gate 1 subjek + posisi pita tajam → Gate 2 gambar dasar → Gate 3 storyboard + perbandingan → produksi efek → QC frame final → hasil untuk persetujuan)
 ```
 
-### 3.12 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.12 `/tinybuild` — bangunan mini dibangun dari nol
+
+**Sintaks:** `/tinybuild <bangunan>`, misalnya `/tinybuild rumah kampung di tepi danau`, `/tinybuild mercusuar`.
+
+**Cara kerjanya:** satu bangunan mini dibangun utuh dari lahan kosong sampai payoff berpenghuni dalam 60–80 detik, delapan segmen tahap-per-cut (lahan/material → fondasi → lantai/rangka → dinding → rangka atap → penutup atap → detail/fixture → lanskap/payoff), dengan tangan raksasa sebagai isyarat skala. Kausalitas wajib terlihat: lampu hanya menyala setelah fixture terpasang, listrik tersambung, dan saklar ditekan — berlaku sama untuk api dan air. Audio ASMR kontak natural tersinkron gerakan, tanpa musik dan tanpa narasi, QC Gate A–H.
+
+### 3.13 `/diorama` — dunia mini utuh, render lokal nol kuota
+
+**Sintaks:** `/diorama <subjek>`, misalnya `/diorama Bendungan Cirata`, `/diorama Jembatan Barelang`, `/diorama Gunung Bromo`.
+
+**Cara kerjanya:** berbeda dari /motion yang hero object-nya di tengah panggung, /diorama membangun **satu dunia mini utuh** sebagai geometri 3D dari kode — bendungan, jembatan, gunung berapi, kota tua, pelabuhan, atau landmark Indonesia lain — lalu kamera aerial pan/zoom/putar pelan menjelajahinya mengikuti narasi edukasi (sejarah → pembangunan → jadi → fungsi → sekarang → penutup). Seluruhnya dirender lokal pakai kode: nol kuota generate video/image AI, yang membatasi hanya waktu render. Objek wajib **padat dan kaya** — pohon bertajuk berlapis rapat, terrain berkontur, bangunan berdetail permukaan, kilau air lembut, bayangan di bawah objek; dunia yang terbaca kotak-kotak polos gagal QC. Teks mengikuti gaya /motion: judul kinetic word-pop, subtitle stiker kata-per-kata sinkron narasi, label pill fakta melayang, dan **tanpa tulisan/watermark di pojok kanan bawah**. Setiap angka fakta diverifikasi dari sumber tepercaya sebelum produksi. Lima gerbang persetujuan, berhenti di approval kreator sebelum posting.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /diorama Jembatan Barelang
+Muse: (Gate 1 subjek + judul hook + fakta terverifikasi + naskah per adegan)
+Kamu:  APPROVE
+Muse: (Gate 2 daftar aset dunia → Gate 3 storyboard still per adegan → produksi render lokal → QC frame final → link download untuk persetujuan)
+```
+
+### 3.14 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -309,6 +332,8 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/asmr`** — [Mendaki Gunung Singgalang hujan deras](../examples/asmr-mendaki-singgalang-hujan-deras.mp4): POV mendaki jalur hutan berlumpur pas hujan deras, tanpa teks/orang, audio hujan natural.
 - **`/mini-cooking`** — [Nasi goreng miniature cooking](../examples/miniature-cooking-nasi-goreng.mp4): bahan asli di sebelah kompor mainan, potongan kecil ditumis di wajan mini, telur disendok dari mangkuk normal, dihidangkan paling terakhir dengan kerupuk utuh sebagai pembanding skala.
 - **`/tilt-shift`** — [Kampung jadi maket](../examples/tilt-shift-kampung-maket.mp4): kampung dari atas berubah jadi maket mainan yang bergerak: bus, mobil, motor, dan orang benar-benar melintas di pita tajam jalan, blur bergradasi di atas-bawahnya.
+- **`/tinybuild`** — [Tiny Kampung House by the Lake](../examples/tiny-builds-lake-house.mp4) (72,0 detik, 720x1280, 24fps): rumah kampung mini dibangun dari lahan kosong sampai payoff — fondasi, rangka, dinding anyaman, atap rumbia, lentera yang baru menyala setelah saklar ditekan, figur nelayan diletakkan tangan raksasa di dermaga.
+- **`/diorama`** — [Prototipe Bendungan Cirata v3](../examples/diorama-bendungan-cirata.mp4) (5,0 detik, 720x1280, 24fps): dunia bendungan low-poly utuh hasil render kode lokal nol kuota — waduk berkilau lembut, dinding bendungan berterasering, menara intake, spillway, powerhouse berjendela menyala, menara transmisi berkabel, keramba dan kendaraan bergerak, kamera aerial mengorbit dan zoom, judul word-pop + subtitle stiker gaya /motion, pojok kanan bawah bersih.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 

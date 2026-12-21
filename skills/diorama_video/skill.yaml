@@ -1,0 +1,5 @@
+name: "diorama_video"
+title: "Diorama Video (/diorama)"
+description: "Create a full-scene 3D low-poly diorama video rendered locally with code: one dense rich miniature world (dam, bridge, volcano, old town, harbour, Indonesian landmark), aerial camera pan/zoom following Indonesian narration, /motion-style kinetic title and word-by-word sticker subtitles, fact pills, no corner watermark, five approval gates, zero AI video/image generation quota. Started by the /diorama command plus a subject."
+category: "Video"
+include_in_prompt: true

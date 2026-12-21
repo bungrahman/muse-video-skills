@@ -5,8 +5,7 @@ jembatan, gunung berapi, kota tua, pelabuhan, landmark Indonesia lain)
 dibangun sebagai geometri 3D dari kode, kamera aerial pan/zoom
 antar-adegan mengikuti narasi edukasi. Format ini dikunci kreator
 2026-12-21 lewat prototipe Bendungan Cirata 5 detik v3
-(`~/workspace/video-projects/diorama-bendungan-contoh-5s/`,
-renderer acuan `render_diorama_v3.py`) yang di-ACC kreator
+(renderer acuan di folder proyek prototipe kreator) yang di-ACC kreator
 "OK mantap" setelah dua koreksi: objek harus padat-kaya, dan teks
 mengikuti gaya /motion tanpa tulisan pojok kanan bawah.
 
