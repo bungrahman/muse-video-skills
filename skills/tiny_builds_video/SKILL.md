@@ -148,3 +148,9 @@ ritme 2 segmen per hari pada episode villa Barelang mulai 2026-12-21
 pagi untuk mengukur pola pulihnya limit; hasil uji dicatat di sini
 setelah diketahui, dan rencana produksi berikutnya memakai angka
 nyata itu, bukan tebakan.
+- 2026-12-21 13.46 WIB: uji generate 2 segmen di chat biasa, keduanya
+  ditolak video_daily_budget_exhausted. Limit belum pulih ~13 jam
+  setelah mentok; tidak ada pemulihan harian 2 klip sejauh ini.
+  Generate dari scheduled task juga ditolak terpisah
+  (scheduled_video_not_available: butuh subscription atau akun
+  Facebook/Instagram terhubung), jadi uji kuota hanya bisa di chat.
