@@ -28,13 +28,13 @@ https://github.com/user-attachments/assets/f43171c6-4734-4574-bc92-f58d6904c7d7
 
 https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 
-`/mini-cooking` snippet (8s): [examples/snippets/miniature-cooking-nasi-goreng.mp4](examples/snippets/miniature-cooking-nasi-goreng.mp4)
+https://github.com/user-attachments/assets/381e187e-c10b-4b87-8393-1d6cdd00f095
 
-`/tilt-shift` snippet (8s): [examples/snippets/tilt-shift-kampung-maket.mp4](examples/snippets/tilt-shift-kampung-maket.mp4)
+https://github.com/user-attachments/assets/d1f73b98-7f92-4590-a1a6-3b33f95ff88b
 
-`/tinybuild` snippet (8s): [examples/snippets/tiny-builds-lake-house.mp4](examples/snippets/tiny-builds-lake-house.mp4)
+https://github.com/user-attachments/assets/2d5c245c-57fa-4b9c-9d4a-a61b0eda6ea7
 
-`/diorama` snippet (5s): [examples/snippets/diorama-bendungan-cirata.mp4](examples/snippets/diorama-bendungan-cirata.mp4)
+https://github.com/user-attachments/assets/98c749ce-de13-4dd4-b400-fa975ad501a4
 
 ## Documentation / Dokumentasi
 
