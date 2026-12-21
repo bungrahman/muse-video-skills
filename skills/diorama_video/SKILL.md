@@ -184,3 +184,23 @@ kaldera, mercusuar. Satu episode = satu dunia utuh; jangan mengulang
 dunia/naskah episode sebelumnya persis sama (risiko konten
 mass-produced di kebijakan monetisasi). Catat subjek yang sudah
 dipakai agar tidak duplikat.
+
+## KAMUS KAMERA EMOSI (locked 2026-12-21 — gerakan kamera mengikuti emosi narasi)
+
+Locked as a dictionary: aturan kamera lama bilang kamera harus bergerak; kamus ini bilang gerakan MANA untuk emosi APA. Ia mempertegas aturan kamera yang sudah ada di skill ini, bukan menggantikannya. Proven readable in a 5-second test (six labelled moves in sequence, antar-frame QC passed).
+
+| Gerakan | Cara | Emosi / fungsi | Jatah |
+|---|---|---|---|
+| **Pull-back** | kamera mundur, karakter makin kecil | sendirian, ditinggal, kalah | bebas, lawan push-in |
+| **Pan / tracking** | pan = kamera berputar di tempat mengikuti arah pandang; tracking = kamera ikut berpindah mengikuti subjek | menoleh menemukan sesuatu; mengikuti perjalanan/aksi | bebas |
+| **Tilt naik** | dari bawah naik pelan ke muka | berkuasa, mengancam — senjata hantu/tokoh dominan | sekali per video, di klimaks |
+| **Crash zoom** | zoom dihentak masuk ke muka, bukan zoom pelan | kaget, penekanan | maks 2x video panjang, di kata pemicu kaget |
+| **Hitchcock zoom** | muka tetap segitu, background meregang (dolly lawan perubahan FOV) | dunia berubah, titik balik sadar | 1x per judul, di titik balik |
+| **Crane naik** | kamera naik, ruangan/set kebuka semua | lega, titik balik, reveal akhir | bebas, terutama penutup |
+
+Aturan pengikat:
+1. **Terikat emosi + kata pemicu.** Scene table wajib kolom **Gerakan Kamera + Emosi + Kata Pemicu** per beat: gerakan apa, emosi narasi apa yang dilayaninya, kata VO apa yang memulainya. Kamera bergerak karena cerita bilang begitu, bukan karena bosan — gerakan tanpa kaitan emosi narasi = QC fail, sama seperti gerakan tokoh generik.
+2. **Jatah bumbu keras dibatasi.** Crash zoom dan Hitchcock zoom adalah bumbu keras: melebihi jatah di tabel = revisi, kebanyakan merusak rasa dan jadi komedi/murahan.
+3. **QC antar-frame final MP4.** Tiap gerakan kamus diverifikasi dari frame berurutan MP4 final (awal vs akhir gerakan terbaca: karakter mengecil, background meregang, set kebuka), bukan dari niat scene table. Gerakan yang tidak terbaca di frame = belum lolos.
+
+**Dosis /diorama: VERSI AERIAL SAJA.** Yang berlaku crane naik (bahasa asli diorama), pull-back menunjukkan skala raksasa, push-in ke detail, pan aerial antar-bagian dunia — semua terikat emosi/kata pemicu narasi. **Crash zoom dan Hitchcock zoom DILARANG** di /diorama: keduanya merusak rasa maket tenang yang jadi janji format ini.

@@ -320,3 +320,23 @@ Aturan bersama semua skill video dalam suite ini. Berlaku di setiap produksi, te
 - Video dalam satu slate/seri wajib bervariasi nyata — cerita, set, hook, dan struktur berbeda — agar tidak terbaca produksi massal templated (inauthentic content).
 - Bila visual/suara hasil AI dan platform mewajibkan disclosure, paket posting wajib menginstruksikan menyalakan label AI-info/AI-generated.
 - Judul, thumbnail, dan frame pertama tidak boleh clickbait kosong: yang dijanjikan harus benar-benar ada dan dibayar di dalam video.
+
+## KAMUS KAMERA EMOSI (locked 2026-12-21 — gerakan kamera mengikuti emosi narasi)
+
+Locked as a dictionary: aturan kamera lama bilang kamera harus bergerak; kamus ini bilang gerakan MANA untuk emosi APA. Ia mempertegas aturan kamera yang sudah ada di skill ini, bukan menggantikannya. Proven readable in a 5-second test (six labelled moves in sequence, antar-frame QC passed).
+
+| Gerakan | Cara | Emosi / fungsi | Jatah |
+|---|---|---|---|
+| **Pull-back** | kamera mundur, karakter makin kecil | sendirian, ditinggal, kalah | bebas, lawan push-in |
+| **Pan / tracking** | pan = kamera berputar di tempat mengikuti arah pandang; tracking = kamera ikut berpindah mengikuti subjek | menoleh menemukan sesuatu; mengikuti perjalanan/aksi | bebas |
+| **Tilt naik** | dari bawah naik pelan ke muka | berkuasa, mengancam — senjata hantu/tokoh dominan | sekali per video, di klimaks |
+| **Crash zoom** | zoom dihentak masuk ke muka, bukan zoom pelan | kaget, penekanan | maks 2x video panjang, di kata pemicu kaget |
+| **Hitchcock zoom** | muka tetap segitu, background meregang (dolly lawan perubahan FOV) | dunia berubah, titik balik sadar | 1x per judul, di titik balik |
+| **Crane naik** | kamera naik, ruangan/set kebuka semua | lega, titik balik, reveal akhir | bebas, terutama penutup |
+
+Aturan pengikat:
+1. **Terikat emosi + kata pemicu.** Scene table wajib kolom **Gerakan Kamera + Emosi + Kata Pemicu** per beat: gerakan apa, emosi narasi apa yang dilayaninya, kata VO apa yang memulainya. Kamera bergerak karena cerita bilang begitu, bukan karena bosan — gerakan tanpa kaitan emosi narasi = QC fail, sama seperti gerakan tokoh generik.
+2. **Jatah bumbu keras dibatasi.** Crash zoom dan Hitchcock zoom adalah bumbu keras: melebihi jatah di tabel = revisi, kebanyakan merusak rasa dan jadi komedi/murahan.
+3. **QC antar-frame final MP4.** Tiap gerakan kamus diverifikasi dari frame berurutan MP4 final (awal vs akhir gerakan terbaca: karakter mengecil, background meregang, set kebuka), bukan dari niat scene table. Gerakan yang tidak terbaca di frame = belum lolos.
+
+**Dosis /roblox: PENUH.** Keenam gerakan berlaku horor dan edukasi, termasuk internal QC slate full-auto. Tilt naik adalah senjata hantu di klimaks; pull-back untuk beat ditinggal/sendirian sesudah hantu hilang; crane naik membuka set di akhir Part 3/video panjang.
