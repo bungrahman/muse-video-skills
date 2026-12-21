@@ -1,6 +1,6 @@
 # Muse Video Skills
 
-A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, miniature-cooking videos, tilt-shift miniature-effect videos, presenter-replacement edits, and miniature full-build construction ASMR. The suite currently contains **twelve skills**.
+A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, miniature-cooking videos, tilt-shift miniature-effect videos, presenter-replacement edits, miniature full-build construction ASMR, and code-rendered low-poly diorama worlds. The suite currently contains **thirteen skills**.
 
 Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`) that tells Muse exactly how to run one video format: a coded intake checklist the creator answers with short codes, a scene table, locked characters and voices, camera grammar, layered quality checks, and a ready-to-post delivery package.
 
@@ -8,7 +8,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (all twelve skills now have showcase examples; the newest ones, `/mini-cooking`, `/tilt-shift`, and `/tinybuild`, are linked as files below the embedded previews) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (all thirteen skills now have showcase examples; the newest ones, `/mini-cooking`, `/tilt-shift`, `/tinybuild`, and `/diorama`, are linked as files below the embedded previews) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -34,6 +34,8 @@ https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 
 `/tinybuild` snippet (8s): [examples/snippets/tiny-builds-lake-house.mp4](examples/snippets/tiny-builds-lake-house.mp4)
 
+`/diorama` snippet (5s): [examples/snippets/diorama-bendungan-cirata.mp4](examples/snippets/diorama-bendungan-cirata.mp4)
+
 ## Documentation / Dokumentasi
 
 📖 **Full usage guide (Bahasa Indonesia): [docs/PANDUAN.md](docs/PANDUAN.md)** — how to get and install these skills in Muse, how to use each command step by step (with example conversations), what you must adapt to your own setup, the shared quality system, and an FAQ/troubleshooting section.
@@ -54,6 +56,7 @@ https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 | `/mini-cooking` | `skills/miniature_cooking_video/` | Photorealistic miniature-cooking videos: ALL cooking equipment is toy-sized mini, ingredients stay real original size beside it as scale reference, oversized ingredients enter as small cut pieces shown beside the whole ingredient, eggs are cracked into a normal bowl then spooned in, liquids go through a tiny spoon first, cooking steps follow the real recipe order, and the dish is only served in its dish at the very end once fully cooked; five gates, per-step segment production, final-frame QC |
 | `/tilt-shift` | `skills/tilt_shift_video/` | Tilt-shift miniature-effect videos: a village, city, market or harbour from a high angle made to look like a toy model — one thin sharp band following the main subject, smooth graduated blur above and below, saturation raised like model paint, slow push-in, an original-vs-tilt-shift comparison still as QC proof, plus a shift mode for architecture perspective correction; five gates |
 | `/tinybuild` | `skills/tiny_builds_video/` | Miniature full-build construction ASMR: any tiny building (kampung house, mountain cabin, lighthouse, bakery, workshop) built from an empty plot to a lived-in payoff in 60–80s, eight stage-per-cut segments (site/materials, foundation, floor/frame, walls, roof frame, roof cover, details/fixtures, landscaping/payoff), giant-hands scale cue, a locked continuity bible across segments, mandatory visible causality (a lamp lights only after fixture installed, power connected, and switch pressed; same for fire and water), natural contact-synced ASMR audio with no music or narration, RME Gate A–H QC with honest NOT_VERIFIABLE audio sync |
+| `/diorama` | `skills/diorama_video/` | Low-poly 3D diorama worlds rendered 100% locally with code (zero video-generation quota, zero AI image/video): one whole miniature world — dam, bridge, volcano, harbour, Indonesian landmark — explored by an aerial pan/zoom camera following the narration (history → construction → finished → function → today), locked dense-and-rich object standard (layered varied trees, subdivided terraced terrain with grain, detailed buildings with road markings, railings, lamps, lit windows and cables, soft water glints instead of bright tiles, shadows, closed world edges; plain/simple objects are a QC fail), /motion-style kinetic word-pop title, word-by-word sticker subtitles, small fact pills, and no bottom-right watermark text; five approval gates |
 
 ## Showcase — real productions made with these skills (contoh hasil nyata)
 
@@ -74,6 +77,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | [Nasi goreng miniature cooking](examples/miniature-cooking-nasi-goreng.mp4) | `/mini-cooking` | 15.0s · 720x1280 · 30fps | Real-size ingredients beside a toy-sized stove, small cut pieces sauteed in the tiny wok, egg spooned from a normal bowl, rice spooned from a normal plate, soy sauce dripped via a tiny spoon, served only at the end with a whole prawn cracker as the final scale contrast |
 | [Kampung jadi maket (tilt-shift)](examples/tilt-shift-kampung-maket.mp4) | `/tilt-shift` | 8.0s · 720x1280 · 30fps | An Indonesian village from above turned into a moving toy model: buses, cars, motorcycles and people really move through the thin sharp band on the road, graduated blur above and below, raised saturation |
 | [Tiny Kampung House by the Lake](examples/tiny-builds-lake-house.mp4) | `/tinybuild` | 72.0s · 720x1280 · 24fps | The skill's first full build: staked empty plot, foundation posts, floor and frame, woven bamboo walls, roof frame, thatch layers, door/window and an unlit lantern with battery connected, then landscaping, the switch pressed before the lantern lights, and a fisherman figurine placed by hand on the dock as a fish jumps; eight hard-cut stages, giant hands, natural ASMR, Gate A–H QC PASS_WITH_NOTES |
+| [Bendungan Cirata diorama prototype v3](examples/diorama-bendungan-cirata.mp4) | `/diorama` | 5.0s · 720x1280 · 24fps | The skill's locked prototype: a whole code-rendered low-poly dam world (~248k static triangles) — teal reservoir with soft sun glint, terraced grassy dam wall with road markings, railings and street lamps, intake tower, spillway, powerhouse with lit windows, transmission towers with cables, 620 layered trees, floating fish cages, boats and moving vehicles — aerial camera orbiting and zooming in, /motion-style kinetic word-pop title, word-by-word sticker subtitles synced to Indonesian TTS narration, fact pill, clean bottom-right corner, rendered locally with zero generation quota |
 
 > **Honest note:** one example video per skill **is included in this repo** under [`examples/`](examples/) — click a production title above to watch it. Full production outputs and working files are not kept here; media files are excluded elsewhere by design (see `.gitignore`). The skills are the recipes; these productions are what came out of them.
 
