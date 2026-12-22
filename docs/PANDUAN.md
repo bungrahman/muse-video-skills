@@ -361,7 +361,7 @@ Skill menyebut folder dengan nama umum seperti `projects/…`, `assets/…`, dan
 
 ### 4.3 Suara (TTS dan rekaman)
 
-- **Bawaan (gratis):** Microsoft Edge TTS dengan profil suara per tokoh (suara laki-laki/perempuan Bahasa Indonesia + pengaturan kecepatan/nada per karakter). Ini yang dipakai skill secara default dan tidak berbayar.
+- **Bawaan (gratis):** voice library Muse dengan satu suara Bahasa Indonesia berbeda per tokoh (nama + ID katalog + speed terkunci di skill; untuk `/roblox` delapan tokoh = delapan voice, Edge TTS sudah digantikan sejak 2026-12-22). Ini yang dipakai skill secara default dan tidak berbayar.
 - **Suaramu sendiri:** untuk `/motion`, sumber suara yang diutamakan adalah **rekaman suaramu** membaca naskah per scene yang sudah disetujui. Kalau rekaman belum ada, Muse memakai TTS dan **wajib menyatakannya terus terang** — Muse tidak akan pernah mengklaim suara TTS sebagai suaramu.
 - Profil suara per tokoh disimpan sebagai tabel di dalam skill; sesuaikan nama tokoh dan profilnya dengan pemeranmu.
 
