@@ -321,7 +321,34 @@ Kamu:  APPROVE
 Muse: (Gate 2 daftar aset dunia → Gate 3 storyboard still per adegan → produksi render lokal → QC frame final → link download untuk persetujuan)
 ```
 
-### 3.14 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.14 `/kolase` `/bongkar` `/gamejadul` `/simrumah` — empat style pack animasi
+
+**Sintaks:** `/kolase <topik fakta>`, `/bongkar <benda>`, `/gamejadul <misi>`, `/simrumah <rutinitas>` — misalnya `/kolase kenapa Barelang punya enam jembatan`, `/bongkar isi dalam HP`, `/gamejadul antar galon ke warung`, `/simrumah masak pagi sebelum kerja`.
+
+**Cara kerjanya:** satu skill (`animation_style_packs`) berisi empat gaya animasi vertikal render-by-code bernama sendiri, semuanya di standar 3D real yang sama: objek harus mirip benda aslinya (siluet, bagian-bagian, material, dan skala terbaca sebagai benda itu), mesh padat kaya bertekstur — kubus polos, bentuk datar, dan placeholder adalah gagal QC, bukan draft. **`/kolase` Kolase Fakta** menjelaskan fakta/sejarah/geografi di meja arsip nyata: kertas robek berlapis, peta pop-up 3D, benang merah menggambar rute, stabilo menyorot kata kunci, stempel penutup. **`/bongkar` Bongkar Tuntas** membedah benda nyata jadi komponennya (layar, board ber-chip, baterai, modul kamera) dengan label bernomor yang utuh terbaca, lalu merakitnya kembali. **`/gamejadul` Misi Kampung** adalah 3D low-poly rasa game konsol lama: tokoh menjalankan misi fisik di kampung padat, lengkap dengan HUD panel objektif, bintang wanted, dan radar. **`/simrumah` Sim Rumah Tangga** menampilkan rumah cutaway dua ruang yang memenuhi frame, tokoh menjalani rutinitas dengan kontak tangan–prop nyata, kristal di atas kepala, dan bar kebutuhan yang naik-turun. Keempatnya memakai overlay `/render` (3.15) secara wajib, storyboard still per shot di-QC sebelum render penuh, narasi harus terlihat di gambar pada beat-nya, mastering audio -14 LUFS, dan berhenti di approval kreator sebelum posting. Bukti patokan 5 detik tiap gaya ada di folder `examples/` (file `*-bukti-5detik.mp4`).
+
+**Contoh percakapan:**
+
+```
+Kamu:  /bongkar isi dalam HP
+Muse: (konfirmasi singkat: pack, durasi target, bahasa, channel tujuan)
+Kamu:  gas
+Muse: (tabel scene per beat + kolom RENDER → storyboard stills + anti-cacat gate → render penuh → QC frame final → paket posting + link download untuk persetujuan)
+```
+
+### 3.15 `/render` — overlay rendering + mastering untuk semua video render-by-code
+
+**Sintaks:** `/render` untuk memanggilnya langsung, atau otomatis sebagai overlay di setiap produksi video render-by-code (skill yang gambarnya dirender dari kode, misalnya /roblox, /onthel, /motion, /stickman, /diorama, dan style pack 3.14).
+
+**Cara kerjanya:** ini companion overlay seperti `/hidup` — ia menambah, tidak menggantikan, gate/intake/cast lock skill host. Yang ditambahkannya: standar scene setup dan color management Three.js, material/lighting dengan **satu sumber bayangan bernama** per lokasi plus contact shadow di semua titik sentuh, kamera push-in/look-ahead/shake, game-feel/juice per tier, shader murah yang muat budget render software (SwiftShader, tanpa GPU), variasi set prosedural seeded, mastering audio **-14 LUFS ±1 / true peak ≤-1 dBTP** terukur dari file final, dan QC gaya playtest. Di tabel scene host, setiap beat wajib punya baris `RENDER: rasa→keputusan · key light bernama · kamera · tier juice · seed/set` — baris RENDER kosong berarti gate storyboard gagal, sama seperti baris HIDUP kosong. Storyboard stills harus lolos anti-cacat gate (objek terbaca sebagai benda aslinya, hero utuh dengan margin aman, label utuh terbaca di ukuran HP) sebelum render penuh, dan QC final melaporkan angka produksi dengan jujur: resolusi internal, waktu render per frame, seed, dan keterbatasan yang tersisa. Bila bentrok dengan aturan terkunci skill host (format/resolusi master, identitas visual, dosis kamera), aturan host yang menang — overlay ini menaikkan standar render di dalam identitas host, bukan mengubahnya. Skill generate-AI (/asmr, /mini-cooking, /tilt-shift) tidak termasuk overlay ini kecuali kreator memanggil `/render` sendiri.
+
+### 3.16 Bukti gaya (style proof) — gaya baru dibuktikan dulu, baru dikunci
+
+**Sintaks:** tidak ada command khusus; skill `video_style_proof` berjalan saat kamu membawa gaya, standar render, atau set aset baru/adaptasi — misalnya "coba gaya kolase kayak referensi ini" atau "adaptasi teknik dari repo animasi itu".
+
+**Cara kerjanya:** sebelum gaya baru dikunci jadi skill, dibatch, atau diposting, Muse membuktikan **satu contoh pendek di standar kualitas penuh** yang berlaku (bukan versi murah): render lewat pipeline asli, objek padat bertekstur dan mirip benda aslinya, narasi dan gambar sepakat per beat, frame final dicek di ukuran tampil sebenarnya. Placeholder flat dan bentuk polos adalah bukti yang gagal, bukan draft — kecepatan tidak menurunkan standar. Contoh itu dikirim sebagai link download, dinyatakan jelas belum diposting dan belum dikunci, lalu kamu yang menilai. Kalau ditolak, Muse mengakui cacatnya apa adanya, merevisi contoh yang sama, dan membawanya kembali untuk dinilai ulang. Kalau satu contoh di-approve, contoh itu jadi patokan: gaya/varian lain dinaikkan ke standar contoh tersebut sebelum dikirim, bukan dinilai di standar masing-masing yang lebih rendah. Diam bukan approval — gaya hanya dikunci/dibatch/diposting setelah kamu bilang OK. Empat style pack di 3.14 lahir persis lewat jalur ini: versi flat pertamanya ditolak, direvisi naik ke 3D real, baru dikunci setelah bukti 5 detiknya di-approve.
+
+### 3.17 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -339,6 +366,11 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/tilt-shift`** — [Kampung jadi maket](../examples/tilt-shift-kampung-maket.mp4): kampung dari atas berubah jadi maket mainan yang bergerak: bus, mobil, motor, dan orang benar-benar melintas di pita tajam jalan, blur bergradasi di atas-bawahnya.
 - **`/tinybuild`** — [Tiny Kampung House by the Lake](../examples/tiny-builds-lake-house.mp4) (72,0 detik, 720x1280, 24fps): rumah kampung mini dibangun dari lahan kosong sampai payoff — fondasi, rangka, dinding anyaman, atap rumbia, lentera yang baru menyala setelah saklar ditekan, figur nelayan diletakkan tangan raksasa di dermaga.
 - **`/diorama`** — [Prototipe Bendungan Cirata v3](../examples/diorama-bendungan-cirata.mp4) (5,0 detik, 720x1280, 24fps): dunia bendungan low-poly utuh hasil render kode lokal nol kuota — waduk berkilau lembut, dinding bendungan berterasering, menara intake, spillway, powerhouse berjendela menyala, menara transmisi berkabel, keramba dan kendaraan bergerak, kamera aerial mengorbit dan zoom, judul word-pop + subtitle stiker gaya /motion, pojok kanan bawah bersih.
+
+- **`/kolase`** — [Bukti Kolase Fakta](../examples/kolase-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): meja arsip kertas bertekstur robek berlapis, peta pop-up, benang merah 3D menggambar rute, stabilo, stempel ARSIP FAKTA — bukti yang di-approve kreator 2026-12-25.
+- **`/bongkar`** — [Bukti Bongkar Tuntas](../examples/bongkar-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): HP 3D nyata meledak jadi layar, board ber-chip, baterai, dan modul kamera dengan label bernomor utuh terbaca (termasuk "5.000 mAh"), lalu merakit kembali.
+- **`/gamejadul`** — [Bukti Misi Kampung](../examples/gamejadul-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): tokoh mengantar galon menyusuri jalan kampung low-poly jadul yang padat, HUD panel objektif + bintang wanted + radar — bukti pertama yang di-approve dan jadi patokan standar tiga pack lainnya.
+- **`/simrumah`** — [Bukti Sim Rumah Tangga](../examples/simrumah-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): rumah cutaway memenuhi lebar frame, tokoh masak di kompor nyata, kristal penanda, bar kebutuhan, dan kursor memilih aksi.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
@@ -390,12 +422,14 @@ Langkah ini penting: sistem kualitas di bagian 5 bergantung pada identitas tokoh
 
 ## 5. Sistem kualitas bersama — kenapa Muse banyak bertanya dan memeriksa
 
-Keempat hal ini akan kamu temui di semua skill. Ini bukan birokrasi; masing-masing lahir dari kegagalan produksi yang nyata.
+Hal-hal ini akan kamu temui di semua skill. Ini bukan birokrasi; masing-masing lahir dari kegagalan produksi yang nyata.
 
 - **Asset Gate (gerbang aset).** Sebelum tabel scene dikunci dan sebelum render apa pun, Muse menyusun `ASSET-CHECKLIST.md` khusus video itu: daftar aset satu per satu (tokoh, properti, latar) dengan status ADA/BELUM. Yang BELUM harus dibangun dan dibuktikan lewat gambar uji **sebelum** render. Tujuannya: tidak ada lagi kejadian "sudah render, ternyata aset X tidak ada".
 - **Isaac Check.** Tiga disiplin anti "kelihatan AI": (1) identitas tokoh hanya satu dan terkunci — tidak ada lembar tebakan banyak pose; (2) kalau gambar referensi bertentangan dengan teks adegan, **gambar yang menang** — referensinya yang diperbaiki, bukan teksnya diakali; (3) setiap beat wajib menyebut kameranya sebagai **sudut · lensa · cahaya** — kata "cinematic" bukan spesifikasi kamera.
 - **Send Check.** Tiga cek dari sisi bahan, cahaya, kamera: (1) **bahan** — tidak ada warna flat; setiap material diberi variasi noise/kotoran/kekasaran, karena permukaan asli tidak ada yang mulus sempurna (satu pengecualian terkunci: `/roblox` mengganti poin bahan ini dengan ROBLOX PADAT — plastik flat ber-studs + set padat tiga lapis, karena tekstur realistis membuatnya berhenti terlihat seperti Roblox); (2) **cahaya** — cahaya harus memantul: satu sumber kunci + cahaya langit + pantulan berwarna dari permukaan sekitar (prinsipnya, diterapkan sesuai kemampuan pipeline masing-masing); (3) **kamera** — ketinggian setara mata (±1,6 m) sebagai bawaan untuk adegan POV/pembuka, memandang *ke dalam* ruang, bukan kamera melayang yang datar.
 - **Overlay HIDUP.** Kehidupan ada di *antara* aksi besar: napas dan kedipan tokoh, jeda reaksi sebelum merespons, gerakan ambien dunia, kamera yang bernapas, tiga lapis suara hidup, dan properti yang ingat keadaannya. Di QC ada cek khusus: ditonton tanpa suara, tidak boleh ada 3 detik yang terasa mati (kecuali beat hening yang memang disengaja).
+- **Overlay RENDER (`/render`).** Untuk video render-by-code: satu sumber bayangan bernama, contact shadow, kamera dan juice yang direncanakan per beat di baris `RENDER:` tabel scene, anti-cacat gate di storyboard stills, dan mastering audio -14 LUFS terukur dari file final. Lihat 3.15.
+- **Bukti gaya (style proof).** Gaya/standar baru tidak langsung dikunci: satu contoh pendek dibuktikan dulu di standar penuh, kreator menilai, baru dikunci/dibatch/diposting. Placeholder flat adalah bukti gagal. Lihat 3.16.
 
 Konsekuensi praktis buatmu: Muse akan sering berhenti untuk checklist, tabel scene, dan laporan QC yang jujur — termasuk melaporkan kekurangan hasil apa adanya. Itu memang desainnya.
 
