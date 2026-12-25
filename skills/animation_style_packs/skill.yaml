@@ -1,0 +1,5 @@
+name: "animation_style_packs"
+title: "Animation Style Packs (/kolase /bongkar /gamejadul /simrumah)"
+description: "Empat style pack animasi vertikal render-by-code bernama sendiri, dikunci kreator 2026-12-25 setelah bukti 5 detik dinilai OK: /kolase Kolase Fakta (meja arsip kertas, peta pop-up, benang merah), /bongkar Bongkar Tuntas (exploded view komponen nyata berlabel utuh), /gamejadul Misi Kampung (3D low-poly jadul padat + HUD misi/bintang/radar), /simrumah Sim Rumah Tangga (rumah cutaway memenuhi frame + kristal + bar kebutuhan). Semua di standar 3D real gamedev_rendering: objek mirip benda aslinya, mesh padat kaya bertekstur, storyboard anti-cacat gate, narasi=visual, hero utuh bermargin, mastering -14 LUFS, full posting package, berhenti di approval kreator. Started by /kolase, /bongkar, /gamejadul, atau /simrumah plus judul/ide video."
+category: "Video"
+include_in_prompt: true

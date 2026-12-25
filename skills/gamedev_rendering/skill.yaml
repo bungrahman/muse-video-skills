@@ -1,0 +1,5 @@
+name: "gamedev_rendering"
+title: "Gamedev Rendering + Mastering (/render)"
+description: "Overlay standar rendering + mastering untuk semua video render-by-code: scene setup dan color management Three.js, material/lighting/shadow satu sumber bayangan bernama, contact shadow, kamera push-in/look-ahead/shake trauma, game-feel/juice per tier, shader murah SwiftShader, variasi set prosedural seeded, budget performa VM, mastering audio -14 LUFS dengan ducking, QC gaya playtest dan anti-cacat gate storyboard stills. Companion overlay seperti /hidup, tidak menggantikan skill host. Dikunci kreator 2026-12-25."
+category: "Video"
+include_in_prompt: true
