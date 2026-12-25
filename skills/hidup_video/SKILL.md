@@ -66,6 +66,21 @@ A beat whose HIDUP line is empty fails the host's pre-render still/preview check
 5. **Prop-state check:** compare first and last still of each touched prop — its state must have evolved or stayed as the story left it, never reset.
 Report the HIDUP Check result honestly in delivery, one line, alongside the host's other QC results.
 
+## DELIVERY NARASI = ADEGAN (terkunci kreator 2026-12-25) — rujukan overlay
+
+Standar penuhnya terkunci kreator 2026-12-25 di skill host bernarasi;
+seksi ini hanya rujukan overlay, bukan duplikasi. Yang masuk kolom
+HIDUP dan HIDUP Check host: (a) **arah baca layar** — arah gerak
+dinilai dari layar penonton (membesar = maju, mengecil = mundur,
+menyamping = menjauh/mendekat); gerak menjauhi ancaman/sumber tidak
+boleh searah kamera sampai terbaca maju, dan QC antar-frame host
+memeriksa arah + perubahan skala di layar, bukan cuma kaki
+melangkah/bob; (b) **reaksi menerjemahkan arti** — jeda reaksi dan
+reaksi wajah/badan tokoh harus membuat penonton awam paham arti
+kejadian, bukan sekadar hidup. Beat hening terencana (musik duck/out,
+tokoh membeku, push-in pelan) adalah still-lock yang disengaja dan
+tidak dihitung stretch mati. Selebihnya ikut standar host.
+
 ## Limits and honesty
 
 - Life is seasoning, not the meal: if ambient motion competes with the actor, captions, or the object-zoom rule, the actor wins — dim/pause the world, never the story.

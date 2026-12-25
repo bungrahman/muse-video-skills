@@ -15,6 +15,60 @@ Flat 2D vector/storybook animation: pastel palette, simple rounded shapes, clean
 - QC from final MP4 frames: character consistency, subtitle legibility, no overlap/tofu, audio no clipping/dead silence.
 - Finished video ships with posting package (title, caption, hashtags) and an explicit send-destination choice (send to the creator's chosen destination, or do not send). Never send without the creator's approval; never mix up destination webhooks.
 
+## DELIVERY NARASI = ADEGAN (terkunci kreator 2026-12-25)
+
+Standar ini dikunci kreator 2026-12-25 setelah sebuah video bukti lolos penilaian kreator:
+penonton awam harus paham maksud adegan dari gambarnya, bukan cuma
+mendengar narasinya. Ia mengikat aturan lama yang sudah ada di skill
+ini — pipeline host dan frontal perpendicular hold — bukan menggantikannya dan bukan menumpuk duplikat;
+bila poin di bawah sudah diatur seksi lama, seksi lama itu yang
+dirujuk. Aturan terkunci host menang bila bentrok.
+
+1. **Satu klausa narasi = satu kejadian harfiah terlihat.** Kejadian
+   mulai pada kata pemicunya; setiap kata kerja narasi wajib
+   benar-benar terjadi di gambar, bukan reaksi generik atau diagram
+   statis yang berdiri sendiri.
+2. **Rantai maksud untuk penonton awam:** normal → anomali/perubahan
+   → reaksi tokoh menerjemahkan arti → bukti fisik → makna terungkap
+   → akibat/penutup. Narasi menjawab satu pertanyaan penonton per
+   kalimat: apa yang terjadi, kenapa aneh/penting, buktinya mana,
+   artinya apa. Tanpa simbol/metafora yang butuh tafsir; satu-satunya
+   misteri yang boleh tersisa adalah pilihan/pertanyaan penutup,
+   bukan maksud cerita.
+3. **ARAH BACA LAYAR.** Arah gerak dinilai dari layar penonton:
+   membesar = maju, mengecil = mundur, menyamping = menjauh/mendekat.
+   Gerak menjauhi ancaman/sumber tidak boleh searah kamera sampai
+   terbaca maju (dan sebaliknya) — pelajaran cacat video bukti:
+   klausa "mundur satu langkah" terbaca maju karena tokoh menghadap
+   kamera dan bergerak menjauhi ancaman searah kamera. Untuk
+   mundur/mendekat yang penting secara cerita pakai shot samping 3/4
+   (ancaman di satu sisi frame, tokoh melangkah ke sisi lain) atau
+   staging setara yang arahnya tidak ambigu. QC strip antar-frame
+   wajib memeriksa arah + perubahan skala di layar, bukan cuma kaki
+   melangkah/bob/posisi dunia 3D.
+4. **Suara dan reaksi sesuai peran.** Tokoh bersuara sesuai peran
+   cerita (dialog tokoh tidak diganti narator tunggal); reaksi
+   wajah/badan terbaca besar saat konflik; punggung tokoh hanya
+   singkat dan disengaja (beat hening), bukan babak konflik.
+5. **Prop payoff dan cahaya.** Bukti/temuan/pengungkapan dapat
+   insert frontal utuh tanpa penghalang, terbaca di ukuran HP
+   (aturan frontal zoom yang sudah ada tetap berlaku); cahaya/glow
+   lahir tepat di sumbernya (bohlam/lampu/senter), tidak menempel di
+   badan tokoh; caption maks 2 baris dan kosong saat beat hening.
+6. **Dosis, bukan kewajiban tiap video:** beat hening terencana
+   sebelum pengungkapan (musik duck/out, tokoh membeku, push-in
+   pelan) dan penutup pengulangan motif gambar pembuka boleh dipakai
+   bila cerita membutuhkannya.
+7. **Gate 3 + Gate 5.** Gate 3 storyboard: tiap klausa narasi punya
+   still kejadiannya, bukan cuma suasana. Gate 5 QC: tabel bukti
+   `timestamp | klausa narasi | kejadian terlihat | sesuai/tidak`
+   dari frame MP4 final, plus strip antar-frame untuk gerak penting;
+   plus **UJI PEMAHAMAN BISU** — contact sheet tanpa narasi harus
+   bisa diceritakan ulang maksudnya oleh yang tidak tahu naskah.
+   Klausa yang gagal = render ulang beat itu; tidak boleh ditulis
+   sebagai kompromi lolos.
+8. **Dosis host ini:** identitas visual flat/pastel tidak diubah; yang mengikat adalah kesesuaian klausa-kejadian + arah baca layar pada gerak tokoh/kamera.
+
 ## Anti Slop & Kebijakan Platform
 
 Aturan bersama semua skill video dalam suite ini. Berlaku di setiap produksi, termasuk slate/seri full-auto, dan dicek di QC internal sebelum video dikirim/diposting. Bila ragu ada pelanggaran: perbaiki dulu atau laporkan — jangan kirim yang melanggar.
