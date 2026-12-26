@@ -1,0 +1,5 @@
+name: "bedah_video"
+title: "Bedah Objek (/bedah)"
+description: "Create a landscape 16:9 code-rendered explainer that dissects one whole 3D hero object, machine, or vehicle in its minimal environment: orbiting camera, chapter-by-chapter breakdown (scale hook, animated dimension lines, labelled exterior parts, moving mechanisms, hidden/below-surface parts, dollhouse cutaway interior, all-labels profile recap), pill labels with leader lines pinned to components, burned-in Indonesian subtitles synced to narration clauses, gamedev_rendering overlay, -14 LUFS mastering, full posting package, stops at creator approval. Started by the /bedah command plus a subject."
+category: "Video"
+include_in_prompt: true

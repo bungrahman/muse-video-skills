@@ -1,6 +1,6 @@
 # Panduan Penggunaan — Muse Video Skills
 
-Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 13 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
+Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 17 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
 
 ---
 
@@ -14,7 +14,7 @@ Skill adalah **buku panduan kerja (playbook)** yang dimuat Muse saat dibutuhkan.
 
 Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, Muse mengerjakan video dengan caranya sendiri yang berubah-ubah. Dengan skill, setiap video mengikuti alur dan standar yang sama.
 
-### Enam belas skill di repo ini
+### Tujuh belas skill di repo ini
 
 | Perintah | Format video |
 |---|---|
@@ -32,6 +32,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | `/tinybuild` | Video miniature full-build construction ASMR — bangunan mini apa pun (rumah kampung, kabin gunung, mercusuar, toko roti, bengkel) dibangun dari lahan kosong sampai payoff berpenghuni dalam 60–80 detik, delapan segmen tahap-per-cut, isyarat skala tangan raksasa, kausalitas terlihat wajib (lampu menyala hanya setelah fixture terpasang, listrik tersambung, dan saklar ditekan), audio ASMR kontak natural tanpa musik/narasi |
 | `/diorama` | Video diorama 3D low-poly full-scene, render 100% lokal pakai kode (nol kuota generate AI): satu dunia mini utuh padat-kaya — bendungan, jembatan, gunung berapi, kota tua, pelabuhan, landmark Indonesia lain — dijelajahi kamera aerial pan/zoom mengikuti narasi edukasi, judul kinetik + subtitle stiker kata-per-kata gaya /motion, label pill fakta, tanpa watermark pojok; objek kotak-kotak polos gagal QC, fakta diverifikasi, lima gerbang |
 | `/kolase` `/bongkar` `/gamejadul` `/simrumah` | Empat style pack animasi bernama sendiri di standar 3D real: Kolase Fakta (meja arsip, peta pop-up, benang merah), Bongkar Tuntas (exploded view benda nyata berlabel utuh), Misi Kampung (3D low-poly jadul padat + HUD misi), Sim Rumah Tangga (rumah cutaway memenuhi frame + bar kebutuhan); objek mirip benda aslinya, mesh padat kaya, gate anti-cacat storyboard |
+| `/bedah` | Explainer landscape 16:9 bedah objek render-by-code: satu hero object/mesin/kendaraan 3D utuh di lingkungan minimalnya di-orbit kamera dan dibedah per bab — hook skala, dimensi garis ukur beranimasi, bagian luar terlabel, mekanisme bergerak, bagian tersembunyi/bawah permukaan, cutaway interior dollhouse, recap profil semua label; label pill + garis penunjuk menempel komponen, subtitle terbakar sinkron klausa, objek mirip benda aslinya mesh padat bertekstur, gate anti-cacat storyboard, mastering -14 LUFS |
 | `/render` | Overlay rendering + mastering untuk semua video render-by-code: scene/color management Three.js, satu sumber bayangan bernama, contact shadow, kamera, juice, variasi set seeded, budget SwiftShader, mastering -14 LUFS, QC gaya playtest |
 | (bukti gaya) | Buktikan gaya baru/adaptasi dengan satu contoh pendek di standar penuh untuk dinilai kreator sebelum dikunci/dibatch/diposting; placeholder flat = bukti gagal |
 
@@ -52,7 +53,7 @@ Skill-skill pembuat video berbagi pola yang sama: **checklist berkode → perset
 1. **Unduh repo ini.** Pilih salah satu:
    - Clone: `git clone <alamat-repo-ini>` di folder mana pun, atau
    - Download ZIP dari halaman GitHub repo ini lalu ekstrak.
-2. **Salin folder skill yang kamu mau.** Di dalam repo ada folder `skills/` berisi 9 folder skill. Salin folder yang kamu butuhkan (boleh semuanya) ke direktori custom skills di workspace Muse-mu:
+2. **Salin folder skill yang kamu mau.** Di dalam repo ada folder `skills/` berisi 17 folder skill. Salin folder yang kamu butuhkan (boleh semuanya) ke direktori custom skills di workspace Muse-mu:
    ```
    ~/workspace/custom-skills/
    ```
@@ -338,7 +339,7 @@ Muse: (tabel scene per beat + kolom RENDER → storyboard stills + anti-cacat ga
 
 ### 3.15 `/render` — overlay rendering + mastering untuk semua video render-by-code
 
-**Sintaks:** `/render` untuk memanggilnya langsung, atau otomatis sebagai overlay di setiap produksi video render-by-code (skill yang gambarnya dirender dari kode, misalnya /roblox, /onthel, /motion, /stickman, /diorama, dan style pack 3.14).
+**Sintaks:** `/render` untuk memanggilnya langsung, atau otomatis sebagai overlay di setiap produksi video render-by-code (skill yang gambarnya dirender dari kode, misalnya /roblox, /onthel, /motion, /stickman, /diorama, style pack 3.14, dan /bedah 3.17).
 
 **Cara kerjanya:** ini companion overlay seperti `/hidup` — ia menambah, tidak menggantikan, gate/intake/cast lock skill host. Yang ditambahkannya: standar scene setup dan color management Three.js, material/lighting dengan **satu sumber bayangan bernama** per lokasi plus contact shadow di semua titik sentuh, kamera push-in/look-ahead/shake, game-feel/juice per tier, shader murah yang muat budget render software (SwiftShader, tanpa GPU), variasi set prosedural seeded, mastering audio **-14 LUFS ±1 / true peak ≤-1 dBTP** terukur dari file final, dan QC gaya playtest. Di tabel scene host, setiap beat wajib punya baris `RENDER: rasa→keputusan · key light bernama · kamera · tier juice · seed/set` — baris RENDER kosong berarti gate storyboard gagal, sama seperti baris HIDUP kosong. Storyboard stills harus lolos anti-cacat gate (objek terbaca sebagai benda aslinya, hero utuh dengan margin aman, label utuh terbaca di ukuran HP) sebelum render penuh, dan QC final melaporkan angka produksi dengan jujur: resolusi internal, waktu render per frame, seed, dan keterbatasan yang tersisa. Bila bentrok dengan aturan terkunci skill host (format/resolusi master, identitas visual, dosis kamera), aturan host yang menang — overlay ini menaikkan standar render di dalam identitas host, bukan mengubahnya. Skill generate-AI (/asmr, /mini-cooking, /tilt-shift) tidak termasuk overlay ini kecuali kreator memanggil `/render` sendiri.
 
@@ -348,7 +349,22 @@ Muse: (tabel scene per beat + kolom RENDER → storyboard stills + anti-cacat ga
 
 **Cara kerjanya:** sebelum gaya baru dikunci jadi skill, dibatch, atau diposting, Muse membuktikan **satu contoh pendek di standar kualitas penuh** yang berlaku (bukan versi murah): render lewat pipeline asli, objek padat bertekstur dan mirip benda aslinya, narasi dan gambar sepakat per beat, frame final dicek di ukuran tampil sebenarnya. Placeholder flat dan bentuk polos adalah bukti yang gagal, bukan draft — kecepatan tidak menurunkan standar. Contoh itu dikirim sebagai link download, dinyatakan jelas belum diposting dan belum dikunci, lalu kamu yang menilai. Kalau ditolak, Muse mengakui cacatnya apa adanya, merevisi contoh yang sama, dan membawanya kembali untuk dinilai ulang. Kalau satu contoh di-approve, contoh itu jadi patokan: gaya/varian lain dinaikkan ke standar contoh tersebut sebelum dikirim, bukan dinilai di standar masing-masing yang lebih rendah. Diam bukan approval — gaya hanya dikunci/dibatch/diposting setelah kamu bilang OK. Empat style pack di 3.14 lahir persis lewat jalur ini: versi flat pertamanya ditolak, direvisi naik ke 3D real, baru dikunci setelah bukti 5 detiknya di-approve.
 
-### 3.17 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.17 `/bedah` — bedah objek landscape, satu hero utuh di-orbit + cutaway
+
+**Sintaks:** `/bedah <subjek>`, misalnya `/bedah kapal tunda`, `/bedah pesawat turboprop`, `/bedah lokomotif diesel`, `/bedah turbin angin`.
+
+**Cara kerjanya:** satu-satunya format **landscape 16:9 (1280x720, 30fps, ±60–90 detik)** di suite ini. Satu hero object/mesin/kendaraan 3D utuh hasil render kode berdiri di lingkungan minimalnya (laut, landasan, rel) lalu kamera mengorbit dan membedahnya per bab: hook skala dengan pembanding di latar → dimensi dengan garis ukur beranimasi → bagian luar terlabel → mekanisme yang benar-benar bergerak di layar (tali menegang, radar dan baling-baling berputar) → bagian tersembunyi/bawah permukaan bila relevan → cutaway interior gaya dollhouse (mesin, tangki, kabin semua terlabel) → recap profil samping dengan semua label muncul bersamaan. Sistem teksnya konsisten: kotak judul bab kiri-atas, label pill putih + garis penunjuk + titik aksen menempel tepat di komponennya dan muncul pada kata pemicu narasi, subtitle Indonesia terbakar sinkron per klausa. Bedanya dari tetangga: `/bongkar` itu exploded view vertikal (komponen meledak lepas lalu rakit kembali), `/diorama` itu satu dunia mini utuh, sedangkan `/bedah` objeknya tetap utuh — pembedahannya lewat orbit, label, dan cutaway. Objek wajib mirip benda aslinya dengan mesh padat kaya bertekstur (flat/placeholder gagal QC), overlay `/render` (3.15) wajib, storyboard still per bab lolos anti-cacat gate sebelum render penuh, mastering -14 LUFS terukur dari file final, dan berhenti di approval kreator sebelum posting. Format ini dikunci 2026-12-26 setelah video full "Mengenal Kapal Tunda" (69,6 detik) di-approve kreator — kreator waktu itu memilih langsung full ±70 detik, bukan proof pendek.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /bedah lokomotif diesel
+Muse: (konfirmasi singkat: subjek, durasi target, bahasa, channel tujuan)
+Kamu:  gas
+Muse: (tabel scene per bab + kolom RENDER → storyboard stills + anti-cacat gate → render penuh → QC frame final + tabel bukti + uji bisu → paket posting + link download untuk persetujuan)
+```
+
+### 3.18 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -371,6 +387,7 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/bongkar`** — [Bukti Bongkar Tuntas](../examples/bongkar-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): HP 3D nyata meledak jadi layar, board ber-chip, baterai, dan modul kamera dengan label bernomor utuh terbaca (termasuk "5.000 mAh"), lalu merakit kembali.
 - **`/gamejadul`** — [Bukti Misi Kampung](../examples/gamejadul-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): tokoh mengantar galon menyusuri jalan kampung low-poly jadul yang padat, HUD panel objektif + bintang wanted + radar — bukti pertama yang di-approve dan jadi patokan standar tiga pack lainnya.
 - **`/simrumah`** — [Bukti Sim Rumah Tangga](../examples/simrumah-bukti-5detik.mp4) (5,0 detik, 720x1280, 30fps): rumah cutaway memenuhi lebar frame, tokoh masak di kompor nyata, kristal penanda, bar kebutuhan, dan kursor memilih aksi.
+- **`/bedah`** — ["Mengenal Kapal Tunda"](../examples/bedah-kapal-tunda.mp4) (69,6 detik, 1280x720, 30fps): format landscape pertama di suite ini — satu kapal tunda 3D utuh hasil render kode di laut terbuka, di-orbit dan dibedah delapan bab: hook skala melawan kapal kontainer raksasa, garis ukur ±30 m × ±10 m, fender haluan + fender ban, winch dengan tali yang terlihat menegang, anjungan jendela 360° + radar berputar, baling-baling kembar dalam nozzle di bawah air, cutaway isi lambung (dua mesin diesel, generator, tangki bahan bakar, kabin awak), recap profil semua label; label pill bergaris penunjuk, subtitle terbakar, -13,3 LUFS. Kreator memilih langsung full dan meng-approve-nya 2026-12-26, mengunci `/bedah`.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
